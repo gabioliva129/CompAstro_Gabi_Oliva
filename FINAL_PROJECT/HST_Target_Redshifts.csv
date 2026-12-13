@@ -1,0 +1,720 @@
+filename,target_name,redshift,NED_status
+hst_stis_ic2497--5322_g750l_cspec.fits,IC 2497,0.050001673,SUCCESS
+hst_stis_bvv2006bj082341d1p241804--6213_g750l_cspec.fits,[VV2006] J082341.1+241804,nan,QUERY_ERROR
+hst_stis_wiseaj024135d03p780106d8--6210_g750l_cspec.fits,WISEA J024135.03+780106.8,2.35,SUCCESS
+hst_stis_g249-36--7063_g430l_cspec.fits,G 249-36,nan,QUERY_ERROR
+hst_stis_g249-36--7063_g230lb_cspec.fits,G 249-36,nan,QUERY_ERROR
+hst_stis_atoj011d3608p41d8350--5519_g750m_cspec.fits,ATO J011.3608+41.8350,nan,QUERY_ERROR
+hst_stis_hd27901--5718_e230h_cspec.fits,HD 27901,nan,NO_REDSHIFT
+hst_stis_sstsl2j004511d79p415024d8--5922_sg230l_cspec.fits,SSTSL2 J004511.79+415024.8,nan,NO_REDSHIFT
+hst_stis_sstsl2j004511d79p415024d8--5922_sg140l_cspec.fits,SSTSL2 J004511.79+415024.8,nan,NO_REDSHIFT
+hst_stis_clsmelotte25vr8--6072_sg230l_cspec.fits,Cl* Melotte 25 VR 8,nan,QUERY_ERROR
+hst_stis_2m0036p18--5098_g750l_cspec.fits,2M0036+18,nan,QUERY_ERROR
+hst_stis_gd279--6242_g430l_cspec.fits,GD 279,nan,QUERY_ERROR
+hst_stis_gd279--6242_g750l_cspec.fits,GD 279,nan,QUERY_ERROR
+hst_stis_gd279--6242_sg230l_cspec.fits,GD 279,nan,QUERY_ERROR
+hst_stis_gd279--6242_sg140l_cspec.fits,GD 279,nan,QUERY_ERROR
+hst_stis_s111tau--5537_e230h_cspec.fits,* 111 Tau,nan,QUERY_ERROR
+hst_stis_s111tau--5537_e140m_cspec.fits,* 111 Tau,nan,QUERY_ERROR
+hst_stis_sn2010kg--5369_g430l_cspec.fits,SN 2010kg,0.016,SUCCESS
+hst_stis_bhdc2009br12i--4399_sg140l_cspec.fits,[HDC2009] R12i,nan,NO_REDSHIFT
+hst_stis_rcm2004-tycho-b--5691_sg230l_cspec.fits,RCM2004-TYCHO-B,nan,QUERY_ERROR
+hst_stis_lp55-41--5951_sg140l_cspec.fits,LP 55-41,nan,QUERY_ERROR
+hst_stis_hd42379--7139_e140m_cspec.fits,HD 42379,nan,QUERY_ERROR
+hst_stis_hd42379--7139_e230m_cspec.fits,HD 42379,nan,QUERY_ERROR
+hst_stis_ngc931--5237_g430m_cspec.fits,NGC 931,0.016642,SUCCESS
+hst_stis_bdp00444--6850_sg140l_cspec.fits,BD+00 444,nan,QUERY_ERROR
+hst_stis_bdp00444--6850_g140m_cspec.fits,BD+00 444,nan,QUERY_ERROR
+hst_stis_bdp56574--6657_e140m_cspec.fits,BD+56 574,nan,QUERY_ERROR
+hst_stis_bdp56574--6657_e230m_cspec.fits,BD+56 574,nan,QUERY_ERROR
+hst_stis_2massj04043936p2158186--4050_g750l_cspec.fits,2MASS J04043936+2158186,nan,NO_REDSHIFT
+hst_stis_2massj04043936p2158186--4050_g750m_cspec.fits,2MASS J04043936+2158186,nan,NO_REDSHIFT
+hst_stis_messier031cbmbt2022b1028--5923_sg140l_cspec.fits,MESSIER 031:[MBT2022] 1028,nan,NO_REDSHIFT
+hst_stis_messier031cbmbt2022b1028--5923_sg230l_cspec.fits,MESSIER 031:[MBT2022] 1028,nan,NO_REDSHIFT
+hst_stis_sdssj090843d25p285229d8--5686_sg230l_cspec.fits,SDSS J090843.25+285229.8,0.9316698,SUCCESS
+hst_stis_gaiadr3866719456827107712--6491_e140m_cspec.fits,Gaia DR3 866719456827107712,nan,QUERY_ERROR
+hst_stis_2massj05415435p2917510--5496_sg140l_cspec.fits,2MASS J05415435+2917510,nan,NO_REDSHIFT
+hst_stis_2massj05415435p2917510--5496_g750l_cspec.fits,2MASS J05415435+2917510,nan,NO_REDSHIFT
+hst_stis_2massj05415435p2917510--5496_g430l_cspec.fits,2MASS J05415435+2917510,nan,NO_REDSHIFT
+hst_stis_2massj05415435p2917510--5496_g230lb_cspec.fits,2MASS J05415435+2917510,nan,NO_REDSHIFT
+hst_stis_2massj09145142p4219570--5847_g230lb_cspec.fits,2MASS J09145142+4219570,0.5491176,SUCCESS
+hst_stis_hd4768--5994_e140h_cspec.fits,HD 4768,nan,QUERY_ERROR
+hst_stis_hd14633--5966_e230h_cspec.fits,HD 14633,nan,QUERY_ERROR
+hst_stis_hd14633--5966_e140h_cspec.fits,HD 14633,nan,QUERY_ERROR
+hst_stis_namemayallii--4708_g750m_cspec.fits,NAME Mayall II,nan,QUERY_ERROR
+hst_stis_namemayallii--4708_g430l_cspec.fits,NAME Mayall II,nan,QUERY_ERROR
+hst_stis_toi-1696b--6667_g140m_cspec.fits,TOI-1696b,nan,QUERY_ERROR
+hst_stis_iptf16fnl--5952_sg140l_cspec.fits,iPTF16fnl,0.016,SUCCESS
+hst_stis_iptf16fnl--5952_sg230l_cspec.fits,iPTF16fnl,0.016,SUCCESS
+hst_stis_galexj095645d1p591241--5837_sg230l_cspec.fits,GALEX J095645.1+591241,nan,QUERY_ERROR
+hst_stis_gd300--6633_e140m_cspec.fits,GD 300,nan,QUERY_ERROR
+hst_stis_supsand--5558_e140m_cspec.fits,* ups And,nan,NO_REDSHIFT
+hst_stis_supsand--5558_e230h_cspec.fits,* ups And,nan,NO_REDSHIFT
+hst_stis_bdp76227--7255_g140m_cspec.fits,BD+76 227,nan,QUERY_ERROR
+hst_stis_bmbh96b122--4705_sg140l_cspec.fits,[MBH96] 122,nan,NO_REDSHIFT
+hst_stis_bmbh96b122--4705_sg230l_cspec.fits,[MBH96] 122,nan,NO_REDSHIFT
+hst_stis_ngc1023--3891_g430l_cspec.fits,NGC 1023,0.002121,SUCCESS
+hst_stis_ngc1023--3891_g750m_cspec.fits,NGC 1023,0.002121,SUCCESS
+hst_stis_schi01ori--0114_e140m_cspec.fits,* chi01 Ori,nan,QUERY_ERROR
+hst_stis_schi01ori--0114_e230h_cspec.fits,* chi01 Ori,nan,QUERY_ERROR
+hst_stis_schi01ori--0114_e230m_cspec.fits,* chi01 Ori,nan,QUERY_ERROR
+hst_cos_schi01ori--0114_g130m-lp01_cspec.fits,* chi01 Ori,nan,QUERY_ERROR
+hst_stis_7c074105d70p321502d00--4717_sg230l_cspec.fits,7C 074105.70+321502.00,nan,QUERY_ERROR
+hst_stis_hd13745--4952_e230m_cspec.fits,HD 13745,nan,QUERY_ERROR
+hst_stis_hd13745--4952_e140m_cspec.fits,HD 13745,nan,QUERY_ERROR
+hst_stis_hd14476--6169_e140m_cspec.fits,HD 14476,nan,QUERY_ERROR
+hst_stis_hd14476--6169_e230m_cspec.fits,HD 14476,nan,QUERY_ERROR
+hst_stis_bk80bsa686134--4609_g750l_cspec.fits,[K80] SA 68 6134,nan,QUERY_ERROR
+hst_stis_qsob2359p068--4576_sg230l_cspec.fits,QSO B2359+068,nan,QUERY_ERROR
+hst_stis_sstsl2j013334d20p303328d6--6024_sg140l_cspec.fits,SSTSL2 J013334.20+303328.6,nan,NO_REDSHIFT
+hst_stis_sstsl2j013334d20p303328d6--6024_sg230l_cspec.fits,SSTSL2 J013334.20+303328.6,nan,NO_REDSHIFT
+hst_stis_sn2024ryv--6542_g430l_cspec.fits,SN 2024ryv,0.015,SUCCESS
+hst_stis_sn2024ryv--6542_g750l_cspec.fits,SN 2024ryv,0.015,SUCCESS
+hst_stis_sn2024ryv--6542_g230lb_cspec.fits,SN 2024ryv,0.015,SUCCESS
+hst_stis_3c135--3857_g750l_cspec.fits,3C 135,0.127379999,SUCCESS
+hst_stis_hd13841--5488_e140h_cspec.fits,HD 13841,nan,QUERY_ERROR
+hst_stis_hd13841--5488_e230h_cspec.fits,HD 13841,nan,QUERY_ERROR
+hst_stis_hd6755--4307_e230m_cspec.fits,HD 6755,nan,QUERY_ERROR
+hst_stis_hd24190--4920_e140h_cspec.fits,HD 24190,nan,QUERY_ERROR
+hst_stis_bhs80b110a--4088_sg140l_cspec.fits,[HS80] 110A,nan,QUERY_ERROR
+hst_stis_vsv895tau--5505_g230lb_cspec.fits,V* V895 Tau,nan,NO_REDSHIFT
+hst_stis_vsv895tau--5505_g750l_cspec.fits,V* V895 Tau,nan,NO_REDSHIFT
+hst_stis_vsv895tau--5505_g430l_cspec.fits,V* V895 Tau,nan,NO_REDSHIFT
+hst_stis_sn2010ju--5368_g430l_cspec.fits,SN 2010ju,0.015,SUCCESS
+hst_stis_2massj03234733p4836161--5455_e140h_cspec.fits,2MASS J03234733+4836161,nan,NO_REDSHIFT
+hst_stis_bdp56508--7430_e230m_cspec.fits,BD+56 508,nan,QUERY_ERROR
+hst_stis_bdp56508--7430_e140m_cspec.fits,BD+56 508,nan,QUERY_ERROR
+hst_stis_pg0122p214--5262_e140m_cspec.fits,PG 0122+214,nan,NO_REDSHIFT
+hst_stis_pg0122p214--5262_e230h_cspec.fits,PG 0122+214,nan,NO_REDSHIFT
+hst_stis_1rxsj095633d9p690017--6529_g430l_cspec.fits,1RXS J095633.9+690017,nan,NO_REDSHIFT
+hst_stis_hd34656--7147_e140h_cspec.fits,HD 34656,nan,QUERY_ERROR
+hst_stis_hd34656--7147_e230h_cspec.fits,HD 34656,nan,QUERY_ERROR
+hst_stis_lspmj0746p2000--4856_g750l_cspec.fits,LSPM J0746+2000,nan,QUERY_ERROR
+hst_stis_ngc2654--4757_g750m_cspec.fits,NGC 2654,0.004465318,SUCCESS
+hst_stis_ngc2654--4757_g430m_cspec.fits,NGC 2654,0.004465318,SUCCESS
+hst_stis_vshntau--0286_e230m_cspec.fits,V* HN Tau,nan,NO_REDSHIFT
+hst_stis_salfaur--4404_e140m_cspec.fits,* alf Aur,nan,NO_REDSHIFT
+hst_stis_bhs80bb324--5521_g750m_cspec.fits,[HS80] B324,nan,QUERY_ERROR
+hst_stis_namebondsvariable--4121_g750l_cspec.fits,NAME Bonds Variable,nan,QUERY_ERROR
+hst_stis_btsk2008b926--3879_g750m_cspec.fits,[TSK2008] 926,0.005931,SUCCESS
+hst_stis_btsk2008b926--3879_g430l_cspec.fits,[TSK2008] 926,0.005931,SUCCESS
+hst_stis_salfcam--6659_e230h_cspec.fits,* alf Cam,nan,NO_REDSHIFT
+hst_stis_salfcam--6659_e140h_cspec.fits,* alf Cam,nan,NO_REDSHIFT
+hst_stis_2massj08503593p1057156--4857_g750l_cspec.fits,2MASS J08503593+1057156,nan,NO_REDSHIFT
+hst_stis_blhk2017b179--6461_sg140l_cspec.fits,[LHK2017] 179,nan,QUERY_ERROR
+hst_stis_lggsj013416d05p303344d2--4090_sg140l_cspec.fits,LGGS J013416.05+303344.2,nan,QUERY_ERROR
+hst_stis_lggsj013416d05p303344d2--4090_sg230l_cspec.fits,LGGS J013416.05+303344.2,nan,QUERY_ERROR
+hst_stis_vslland--4186_sg140l_cspec.fits,V* LL And,nan,NO_REDSHIFT
+hst_stis_lggsj013250d80p303507d6--6019_sg140l_cspec.fits,LGGS J013250.80+303507.6,nan,QUERY_ERROR
+hst_stis_lggsj013250d80p303507d6--6019_sg230l_cspec.fits,LGGS J013250.80+303507.6,nan,QUERY_ERROR
+hst_stis_wiseaj025410d67p603903d3--6658_e140m_cspec.fits,WISEA J025410.67+603903.3,nan,NO_REDSHIFT
+hst_stis_wiseaj025410d67p603903d3--6658_e230m_cspec.fits,WISEA J025410.67+603903.3,nan,NO_REDSHIFT
+hst_stis_bswg2006ba1--5315_g750m_cspec.fits,[SWG2006] A1,nan,QUERY_ERROR
+hst_stis_hd28237--4002_sg140l_cspec.fits,HD 28237,nan,QUERY_ERROR
+hst_stis_hd28237--4002_e230h_cspec.fits,HD 28237,nan,QUERY_ERROR
+hst_stis_2massj08265888p0611428--5844_g230lb_cspec.fits,2MASS J08265888+0611428,0.49483618,SUCCESS
+hst_stis_vshvand--4872_sg140l_cspec.fits,V* HV And,nan,NO_REDSHIFT
+hst_stis_vsswuma--4194_sg140l_cspec.fits,V* SW UMa,0.00011377056,SUCCESS
+hst_stis_qsoj0801p5210--4986_sg140l_cspec.fits,QSO J0801+5210,nan,QUERY_ERROR
+hst_stis_bol477--5916_sg140l_cspec.fits,Bol 477,-0.000501,SUCCESS
+hst_stis_bol477--5916_g430l_cspec.fits,Bol 477,-0.000501,SUCCESS
+hst_stis_bol477--5916_g750l_cspec.fits,Bol 477,-0.000501,SUCCESS
+hst_stis_wiseaj024628d65p692234d1--6211_g750l_cspec.fits,WISEA J024628.65+692234.1,3.223,SUCCESS
+hst_stis_bamb2011bhii2485--5924_sg140l_cspec.fits,[AMB2011] HII 2485,nan,QUERY_ERROR
+hst_stis_bamb2011bhii2485--5924_sg230l_cspec.fits,[AMB2011] HII 2485,nan,QUERY_ERROR
+hst_stis_hd51354--6115_e140m_cspec.fits,HD 51354,nan,QUERY_ERROR
+hst_stis_s35cnc--4219_e230m_cspec.fits,* 35 Cnc,nan,QUERY_ERROR
+hst_stis_7c022118d10p273638d00--4279_g430l_cspec.fits,7C 022118.10+273638.00,nan,QUERY_ERROR
+hst_stis_7c022118d10p273638d00--4279_g750l_cspec.fits,7C 022118.10+273638.00,nan,QUERY_ERROR
+hst_stis_7c022118d10p273638d00--4279_g750m_cspec.fits,7C 022118.10+273638.00,nan,QUERY_ERROR
+hst_stis_hr2174--4942_e230h_cspec.fits,HR 2174,nan,NO_REDSHIFT
+hst_stis_hr2174--4942_e140h_cspec.fits,HR 2174,nan,NO_REDSHIFT
+hst_stis_sn2000fs--4421_g430l_cspec.fits,SN 2000fs,nan,NO_REDSHIFT
+hst_stis_sn2000fs--4421_g750l_cspec.fits,SN 2000fs,nan,NO_REDSHIFT
+hst_stis_irasf02183p0019--5545_sg230l_cspec.fits,IRAS F02183+0019,0.02437,SUCCESS
+hst_stis_pmj01276p7217--6847_e140m_cspec.fits,PM J01276+7217,nan,QUERY_ERROR
+hst_stis_pmj01276p7217--6847_g140m_cspec.fits,PM J01276+7217,nan,QUERY_ERROR
+hst_stis_2massj08333293p1644110--5845_g230lb_cspec.fits,2MASS J08333293+1644110,0.4605502,SUCCESS
+hst_stis_eggr381--5863_sg230l_cspec.fits,EGGR 381,nan,QUERY_ERROR
+hst_stis_7c074500d90p301403d00--4718_g230lb_cspec.fits,7C 074500.90+301403.00,nan,QUERY_ERROR
+hst_stis_bjsd2015bap2341--3952_g430l_cspec.fits,[JSD2015] AP 2341,nan,QUERY_ERROR
+hst_stis_galexj013257d31p303607d5--4697_sg140l_cspec.fits,GALEX J013257.31+303607.5,nan,NO_REDSHIFT
+hst_stis_qsoj0153p0009--5029_sg230l_cspec.fits,QSO J0153+0009,nan,QUERY_ERROR
+hst_stis_sdssj084344d98p354942d0--5890_g430l_cspec.fits,SDSS J084344.98+354942.0,0.05397362,SUCCESS
+hst_stis_hr1609--4081_e230h_cspec.fits,HR 1609,nan,NO_REDSHIFT
+hst_stis_hr1609--4081_e140h_cspec.fits,HR 1609,nan,NO_REDSHIFT
+hst_stis_wiseaj050231d48p072526d4--5260_e230h_cspec.fits,WISEA J050231.48+072526.4,nan,NO_REDSHIFT
+hst_stis_bam85bm333--6460_sg140l_cspec.fits,[AM85] M 33 3,nan,QUERY_ERROR
+hst_stis_hd30649--4434_e230m_cspec.fits,HD 30649,nan,QUERY_ERROR
+hst_stis_stkm1-649--7477_sg140l_cspec.fits,StKM 1-649,nan,QUERY_ERROR
+hst_stis_ngc2985--5388_g750m_cspec.fits,NGC 2985,0.004416,SUCCESS
+hst_stis_qsob0253p0058--5032_sg230l_cspec.fits,QSO B0253+0058,nan,QUERY_ERROR
+hst_stis_ztfj0526p5934--6356_sg140l_cspec.fits,ZTF J0526+5934,nan,QUERY_ERROR
+hst_stis_pg0038p199--5397_g140m_cspec.fits,PG 0038+199,nan,NO_REDSHIFT
+hst_stis_s45tau--5158_e230h_cspec.fits,* 45 Tau,nan,QUERY_ERROR
+hst_stis_s45tau--5158_e230m_cspec.fits,* 45 Tau,nan,QUERY_ERROR
+hst_stis_bcw83b0711p22--7133_e140m_cspec.fits,[CW83] 0711+22,nan,QUERY_ERROR
+hst_stis_vstypsc--4193_e140m_cspec.fits,V* TY Psc,nan,NO_REDSHIFT
+hst_stis_wiseaj040608d06p620606d6--5481_e140h_cspec.fits,WISEA J040608.06+620606.6,nan,NO_REDSHIFT
+hst_stis_t-tau-1--5147_sg140l_cspec.fits,T-TAU-1,nan,QUERY_ERROR
+hst_stis_ptf10zdk--5367_g430l_cspec.fits,PTF 10zdk,0.034,SUCCESS
+hst_stis_szetaur--5954_e230h_cspec.fits,* zet Aur,nan,NO_REDSHIFT
+hst_stis_hd58551--3882_e230m_cspec.fits,HD 58551,nan,NO_REDSHIFT
+hst_stis_brb73ba-1--5512_g750m_cspec.fits,[RB73] A-1,nan,QUERY_ERROR
+hst_stis_cokufvtauc--4051_g750m_cspec.fits,CoKu FV Tau c,nan,QUERY_ERROR
+hst_stis_cokufvtauc--4051_g750l_cspec.fits,CoKu FV Tau c,nan,QUERY_ERROR
+hst_stis_vscytau--4230_e230m_cspec.fits,V* CY Tau,nan,NO_REDSHIFT
+hst_stis_vscytau--4230_e140m_cspec.fits,V* CY Tau,nan,NO_REDSHIFT
+hst_stis_g249-11--5950_sg140l_cspec.fits,G 249-11,nan,QUERY_ERROR
+hst_stis_wiseaj002717d07p644219d7--6594_sg140l_cspec.fits,WISEA J002717.07+644219.7,nan,NO_REDSHIFT
+hst_stis_wiseaj002717d07p644219d7--6594_sg230l_cspec.fits,WISEA J002717.07+644219.7,nan,NO_REDSHIFT
+hst_stis_wiseaj002717d07p644219d7--6594_g430l_cspec.fits,WISEA J002717.07+644219.7,nan,NO_REDSHIFT
+hst_stis_wiseaj002717d07p644219d7--6594_g750l_cspec.fits,WISEA J002717.07+644219.7,nan,NO_REDSHIFT
+hst_stis_hd13854--7432_e230m_cspec.fits,HD 13854,nan,NO_REDSHIFT
+hst_stis_hd13854--7432_e140m_cspec.fits,HD 13854,nan,NO_REDSHIFT
+hst_stis_basw19--5511_g750m_cspec.fits,BASW 19,nan,QUERY_ERROR
+hst_stis_mrk705--5238_sg140l_cspec.fits,Mrk 705,0.02878478,SUCCESS
+hst_stis_mrk705--5238_sg230l_cspec.fits,Mrk 705,0.02878478,SUCCESS
+hst_stis_mrk705--5238_g430m_cspec.fits,Mrk 705,0.02878478,SUCCESS
+hst_stis_messier031cbmbt2022b1025--5932_sg140l_cspec.fits,MESSIER 031:[MBT2022] 1025,nan,NO_REDSHIFT
+hst_stis_messier031cbmbt2022b1025--5932_sg230l_cspec.fits,MESSIER 031:[MBT2022] 1025,nan,NO_REDSHIFT
+hst_stis_2masxj00214838p2218051--4589_sg140l_cspec.fits,2MASX J00214838+2218051,0.019103,SUCCESS
+hst_stis_hg7-204--6073_sg230l_cspec.fits,HG 7-204,nan,QUERY_ERROR
+hst_stis_vsfsaur--5118_sg140l_cspec.fits,V* FS Aur,nan,NO_REDSHIFT
+hst_stis_g107-55--7131_g140m_cspec.fits,G 107-55,nan,QUERY_ERROR
+hst_stis_g107-55--7131_e140m_cspec.fits,G 107-55,nan,QUERY_ERROR
+hst_stis_bzbf2015bngc52054--4616_g430l_cspec.fits,[ZBF2015] NGC520 54,nan,QUERY_ERROR
+hst_stis_bzbf2015bngc52054--4616_g750m_cspec.fits,[ZBF2015] NGC520 54,nan,QUERY_ERROR
+hst_stis_nvssj072343p332631--5548_sg230l_cspec.fits,NVSS J072343+332631,0.0135399997,SUCCESS
+hst_stis_nvssj072343p332631--5548_g430l_cspec.fits,NVSS J072343+332631,0.0135399997,SUCCESS
+hst_stis_ms007007p6338--4665_g230mb_cspec.fits,MS007007+6338,nan,QUERY_ERROR
+hst_stis_m31-iv-b59--4095_sg140l_cspec.fits,M31-IV-B59,nan,QUERY_ERROR
+hst_stis_m31-iv-b59--4095_sg230l_cspec.fits,M31-IV-B59,nan,QUERY_ERROR
+hst_stis_m31-ob48-256--3951_g430l_cspec.fits,M31-OB48-256,nan,QUERY_ERROR
+hst_stis_bwb92ab315a--5516_g750m_cspec.fits,[WB92a] 315A,nan,QUERY_ERROR
+hst_stis_wiseaj013826d28p603346d6--7403_e230m_cspec.fits,WISEA J013826.28+603346.6,nan,NO_REDSHIFT
+hst_stis_wiseaj013826d28p603346d6--7403_e140m_cspec.fits,WISEA J013826.28+603346.6,nan,NO_REDSHIFT
+hst_stis_bhs80bb38--4089_sg140l_cspec.fits,[HS80] B38,nan,QUERY_ERROR
+hst_stis_hg7-44--6078_sg230l_cspec.fits,HG 7-44,nan,QUERY_ERROR
+hst_stis_vsggtau--4054_g750m_cspec.fits,V* GG Tau,nan,NO_REDSHIFT
+hst_stis_vsggtau--4054_g750l_cspec.fits,V* GG Tau,nan,NO_REDSHIFT
+hst_stis_qsob0502p675--4165_g430l_cspec.fits,QSO B0502+675,nan,QUERY_ERROR
+hst_stis_qsob0502p675--4165_g750l_cspec.fits,QSO B0502+675,nan,QUERY_ERROR
+hst_stis_2massj04034930p2610520--4046_g750m_cspec.fits,2MASS J04034930+2610520,nan,NO_REDSHIFT
+hst_stis_2massj04034930p2610520--4046_g750l_cspec.fits,2MASS J04034930+2610520,nan,NO_REDSHIFT
+hst_stis_hd39746--7143_e230m_cspec.fits,HD 39746,nan,QUERY_ERROR
+hst_stis_hd39746--7143_e140m_cspec.fits,HD 39746,nan,QUERY_ERROR
+hst_stis_ngc2273--4633_g750m_cspec.fits,NGC 2273,0.006137579351646,SUCCESS
+hst_stis_ngc2273--4633_g430l_cspec.fits,NGC 2273,0.006137579351646,SUCCESS
+hst_stis_wiseaj013315d22p305330d0--4702_sg230l_cspec.fits,WISEA J013315.22+305330.0,nan,NO_REDSHIFT
+hst_stis_lbqs0048p0025--4712_sg230l_cspec.fits,LBQS 0048+0025,1.1907982,SUCCESS
+hst_stis_hd30652--5536_e230h_cspec.fits,HD30652,nan,QUERY_ERROR
+hst_stis_hd30652--5536_e140m_cspec.fits,HD30652,nan,QUERY_ERROR
+hst_stis_hd46966--7142_e140h_cspec.fits,HD 46966,nan,QUERY_ERROR
+hst_stis_hd46966--7142_e230h_cspec.fits,HD 46966,nan,QUERY_ERROR
+hst_stis_kpd0005p5106--5508_e230m_cspec.fits,KPD 0005+5106,nan,QUERY_ERROR
+hst_stis_kpd0005p5106--5508_e140m_cspec.fits,KPD 0005+5106,nan,QUERY_ERROR
+hst_stis_qsoj0132p0116--5024_sg230l_cspec.fits,QSO J0132+0116,nan,QUERY_ERROR
+hst_stis_ngc2682207--5181_sg230l_cspec.fits,NGC 2682 207,nan,QUERY_ERROR
+hst_stis_ngc2682207--5181_g430l_cspec.fits,NGC 2682 207,nan,QUERY_ERROR
+hst_stis_bdp61195--5943_sg140l_cspec.fits,BD+61 195,nan,QUERY_ERROR
+hst_stis_ngc278--3897_g430l_cspec.fits,NGC 278,0.00209000008,SUCCESS
+hst_stis_ngc278--3897_g750m_cspec.fits,NGC 278,0.00209000008,SUCCESS
+hst_stis_hd85426--6331_sg140l_cspec.fits,HD 85426,nan,QUERY_ERROR
+hst_stis_hd85426--6331_g140m_cspec.fits,HD 85426,nan,QUERY_ERROR
+hst_stis_haro6-28--4049_g750l_cspec.fits,Haro 6-28,nan,QUERY_ERROR
+hst_stis_haro6-28--4049_g750m_cspec.fits,Haro 6-28,nan,QUERY_ERROR
+hst_stis_hd32040--4082_e230h_cspec.fits,HD 32040,nan,NO_REDSHIFT
+hst_stis_hd32040--4082_e140h_cspec.fits,HD 32040,nan,NO_REDSHIFT
+hst_stis_g96-45--5632_g750m_cspec.fits,G 96-45,nan,QUERY_ERROR
+hst_stis_hd50554--7194_g140m_cspec.fits,HD 50554,nan,QUERY_ERROR
+hst_stis_ugc4211--5891_g430l_cspec.fits,UGC 4211,0.0356946938271543,SUCCESS
+hst_stis_ton1125--4722_g430m_cspec.fits,Ton 1125,2.50012,SUCCESS
+hst_stis_2cxoj002654d6p185541--5096_g430l_cspec.fits,2CXO J002654.6+185541,2.33,SUCCESS
+hst_stis_messier031cbmbt2022b0810--5925_sg230l_cspec.fits,MESSIER 031:[MBT2022] 0810,nan,NO_REDSHIFT
+hst_stis_messier031cbmbt2022b0810--5925_sg140l_cspec.fits,MESSIER 031:[MBT2022] 0810,nan,NO_REDSHIFT
+hst_stis_2massj04312405p1800215--4396_sg140l_cspec.fits,2MASS J04312405+1800215,nan,NO_REDSHIFT
+hst_stis_psoj011d0855p41d2974--5928_sg140l_cspec.fits,PSO J011.0855+41.2974,nan,QUERY_ERROR
+hst_stis_psoj011d0855p41d2974--5928_sg230l_cspec.fits,PSO J011.0855+41.2974,nan,QUERY_ERROR
+hst_stis_wiseaj064240d54p014258d3--7146_e140m_cspec.fits,WISEA J064240.54+014258.3,nan,NO_REDSHIFT
+hst_stis_wiseaj064240d54p014258d3--7146_e230m_cspec.fits,WISEA J064240.54+014258.3,nan,NO_REDSHIFT
+hst_stis_pg0909p276--5736_e140m_cspec.fits,PG 0909+276,nan,NO_REDSHIFT
+hst_stis_pg0909p276--5736_e230m_cspec.fits,PG 0909+276,nan,NO_REDSHIFT
+hst_stis_sn2002ap--4826_g230lb_cspec.fits,SN 2002ap,0.002,SUCCESS
+hst_stis_sn2002ap--4826_g430l_cspec.fits,SN 2002ap,0.002,SUCCESS
+hst_stis_sn2002ap--4826_sg140l_cspec.fits,SN 2002ap,0.002,SUCCESS
+hst_stis_sn2002ap--4826_sg230l_cspec.fits,SN 2002ap,0.002,SUCCESS
+hst_stis_lsvp2225--6188_g430l_cspec.fits,LS V +22 25,nan,QUERY_ERROR
+hst_stis_lsvp2225--6188_g750l_cspec.fits,LS V +22 25,nan,QUERY_ERROR
+hst_stis_lsvp2225--6188_g430m_cspec.fits,LS V +22 25,nan,QUERY_ERROR
+hst_stis_lsvp2225--6188_sg140l_cspec.fits,LS V +22 25,nan,QUERY_ERROR
+hst_stis_lsvp2225--6188_sg230l_cspec.fits,LS V +22 25,nan,QUERY_ERROR
+hst_stis_qsoj0831p3635--5423_sg230l_cspec.fits,QSO J0831+3635,nan,QUERY_ERROR
+hst_stis_s74pscb--4080_e140h_cspec.fits,* 74 Psc B,nan,QUERY_ERROR
+hst_stis_hd245770--6305_e140m_cspec.fits,HD 245770,nan,QUERY_ERROR
+hst_stis_lp357-206--6077_sg230l_cspec.fits,LP 357-206,nan,QUERY_ERROR
+hst_stis_galexj031437d3p313639--6488_e140m_cspec.fits,GALEX J031437.3+313639,nan,QUERY_ERROR
+hst_stis_bdp17523--6845_g140m_cspec.fits,BD+17 523,nan,QUERY_ERROR
+hst_stis_bdp17523--6845_sg140l_cspec.fits,BD+17 523,nan,QUERY_ERROR
+hst_stis_2massj00443870p4155534--5927_sg230l_cspec.fits,2MASS J00443870+4155534,nan,NO_REDSHIFT
+hst_stis_2massj00443870p4155534--5927_sg140l_cspec.fits,2MASS J00443870+4155534,nan,NO_REDSHIFT
+hst_stis_hz4--3870_g750l_cspec.fits,HZ 4,nan,QUERY_ERROR
+hst_stis_hz4--3870_sg230l_cspec.fits,HZ 4,nan,QUERY_ERROR
+hst_stis_hz4--3870_sg140l_cspec.fits,HZ 4,nan,QUERY_ERROR
+hst_stis_bssa2010b1812--6023_sg230l_cspec.fits,[SSA2010] 1812,nan,NO_REDSHIFT
+hst_stis_bssa2010b1812--6023_sg140l_cspec.fits,[SSA2010] 1812,nan,NO_REDSHIFT
+hst_stis_wiseaj030136d25p691347d6--7475_sg140l_cspec.fits,WISEA J030136.25+691347.6,nan,NO_REDSHIFT
+hst_stis_wiseaj030136d25p691347d6--7475_g140m_cspec.fits,WISEA J030136.25+691347.6,nan,NO_REDSHIFT
+hst_stis_hd12572--6872_sg140l_cspec.fits,HD 12572,nan,QUERY_ERROR
+hst_stis_ngc2787--3898_g430l_cspec.fits,NGC 2787,0.002322,SUCCESS
+hst_stis_ngc2787--3898_g750m_cspec.fits,NGC 2787,0.002322,SUCCESS
+hst_stis_bhs80b96a--4707_sg140l_cspec.fits,[HS80] 96A,nan,QUERY_ERROR
+hst_stis_bhs80b96a--4707_sg230l_cspec.fits,[HS80] 96A,nan,QUERY_ERROR
+hst_stis_lggsj013327d26p303909d3--4248_sg230l_cspec.fits,LGGS J013327.26+303909.3,nan,QUERY_ERROR
+hst_stis_lggsj013327d26p303909d3--4248_sg140l_cspec.fits,LGGS J013327.26+303909.3,nan,QUERY_ERROR
+hst_stis_bzk2009b38--4706_sg230l_cspec.fits,[ZK2009] 38,nan,QUERY_ERROR
+hst_stis_bzk2009b38--4706_sg140l_cspec.fits,[ZK2009] 38,nan,QUERY_ERROR
+hst_stis_hd15137--4406_e230h_cspec.fits,HD 15137,nan,QUERY_ERROR
+hst_stis_hd15137--4406_e140h_cspec.fits,HD 15137,nan,QUERY_ERROR
+hst_stis_ngc262--4325_g430m_cspec.fits,NGC 262,0.015034,SUCCESS
+hst_stis_ngc262--4325_g430l_cspec.fits,NGC 262,0.015034,SUCCESS
+hst_stis_qsoj0153p0052--5028_sg230l_cspec.fits,QSO J0153+0052,nan,QUERY_ERROR
+hst_stis_ngc2175--7140_e140m_cspec.fits,NGC 2175,nan,NO_REDSHIFT
+hst_stis_ngc2175--7140_e230m_cspec.fits,NGC 2175,nan,NO_REDSHIFT
+hst_stis_hd17948--4761_e230h_cspec.fits,HD 17948,nan,NO_REDSHIFT
+hst_stis_bhs80bb133--4087_sg140l_cspec.fits,[HS80] B133,nan,QUERY_ERROR
+hst_stis_hd23478--4919_e140h_cspec.fits,HD 23478,nan,NO_REDSHIFT
+hst_stis_svshv4476--5510_g750m_cspec.fits,SV* HV 4476,nan,QUERY_ERROR
+hst_stis_galexj013306d53p303010d8--4699_sg230l_cspec.fits,GALEX J013306.53+303010.8,nan,NO_REDSHIFT
+hst_stis_galexj013306d53p303010d8--4699_sg140l_cspec.fits,GALEX J013306.53+303010.8,nan,NO_REDSHIFT
+hst_stis_fw-tau-b--5862_g750l_cspec.fits,FW-TAU-B,nan,QUERY_ERROR
+hst_stis_vsv807tau--4053_g750l_cspec.fits,V* V807 Tau,nan,NO_REDSHIFT
+hst_stis_vsv807tau--4053_g750m_cspec.fits,V* V807 Tau,nan,NO_REDSHIFT
+hst_stis_hd42176b--6840_g140m_cspec.fits,HD 42176b,nan,QUERY_ERROR
+hst_stis_2masxj01375893p2257185--4591_sg140l_cspec.fits,2MASX J01375893+2257185,0.034635,SUCCESS
+hst_stis_t-tau-2--5148_sg140l_cspec.fits,T-TAU-2,nan,QUERY_ERROR
+hst_stis_sdssj081250d80p522530d8--5685_sg230l_cspec.fits,SDSS J081250.80+522530.8,0.001785,SUCCESS
+hst_stis_lp415-829--6085_sg230l_cspec.fits,LP 415-829,nan,QUERY_ERROR
+hst_stis_hd73344--7219_sg140l_cspec.fits,HD 73344,nan,QUERY_ERROR
+hst_stis_hd73344--7219_g140m_cspec.fits,HD 73344,nan,QUERY_ERROR
+hst_stis_g7-16--5377_sg230l_cspec.fits,G 7-16,nan,QUERY_ERROR
+hst_stis_m31-ob78-316--3954_g430l_cspec.fits,M31-OB78-316,nan,QUERY_ERROR
+hst_stis_vsabaur--4112_e140m_cspec.fits,V* AB Aur,nan,NO_REDSHIFT
+hst_stis_vsabaur--4112_g140m_cspec.fits,V* AB Aur,nan,NO_REDSHIFT
+hst_stis_gaiadr3163157325014927360--5141_sg140l_cspec.fits,Gaia DR3 163157325014927360,nan,QUERY_ERROR
+hst_stis_gaiadr3163157325014927360--5141_g430l_cspec.fits,Gaia DR3 163157325014927360,nan,QUERY_ERROR
+hst_stis_wiseaj014835d02p582728d2--7404_e230m_cspec.fits,WISEA J014835.02+582728.2,nan,NO_REDSHIFT
+hst_stis_wiseaj014835d02p582728d2--7404_e140m_cspec.fits,WISEA J014835.02+582728.2,nan,NO_REDSHIFT
+hst_stis_sdssj000152d08p000644d5--5674_sg230l_cspec.fits,SDSS J000152.08+000644.5,-1.9418063e-05,SUCCESS
+hst_stis_sdssj000152d08p000644d5--5674_sg140l_cspec.fits,SDSS J000152.08+000644.5,-1.9418063e-05,SUCCESS
+hst_stis_wiseaj000500d83p634933d2--6593_sg140l_cspec.fits,WISEA J000500.83+634933.2,nan,NO_REDSHIFT
+hst_stis_wiseaj000500d83p634933d2--6593_g430l_cspec.fits,WISEA J000500.83+634933.2,nan,NO_REDSHIFT
+hst_stis_wiseaj000500d83p634933d2--6593_g750l_cspec.fits,WISEA J000500.83+634933.2,nan,NO_REDSHIFT
+hst_stis_wiseaj000500d83p634933d2--6593_sg230l_cspec.fits,WISEA J000500.83+634933.2,nan,NO_REDSHIFT
+hst_stis_hd108--4405_e140m_cspec.fits,HD 108,nan,NO_REDSHIFT
+hst_stis_hd108--4405_e230h_cspec.fits,HD 108,nan,NO_REDSHIFT
+hst_stis_hd108--4405_e230m_cspec.fits,HD 108,nan,NO_REDSHIFT
+hst_stis_hd108--4405_e140h_cspec.fits,HD 108,nan,NO_REDSHIFT
+hst_stis_hd16429--6163_g430m_cspec.fits,HD 16429,nan,NO_REDSHIFT
+hst_stis_s45aur--4764_e230h_cspec.fits,* 45 Aur,nan,QUERY_ERROR
+hst_stis_hd47240--7447_e140h_cspec.fits,HD 47240,nan,NO_REDSHIFT
+hst_stis_hd47240--7447_e230h_cspec.fits,HD 47240,nan,NO_REDSHIFT
+hst_stis_bmap95bm33ob8810--4698_sg140l_cspec.fits,[MAP95] M 33 OB88 10,nan,QUERY_ERROR
+hst_stis_bmap95bm33ob8810--4698_sg230l_cspec.fits,[MAP95] M 33 OB88 10,nan,QUERY_ERROR
+hst_stis_wiseaj093552d85p142246d5--5250_e140h_cspec.fits,WISEA J093552.85+142246.5,nan,NO_REDSHIFT
+hst_stis_wiseaj093552d85p142246d5--5250_e230h_cspec.fits,WISEA J093552.85+142246.5,nan,NO_REDSHIFT
+hst_stis_gd90--4659_sg140l_cspec.fits,GD 90,nan,QUERY_ERROR
+hst_stis_vsv621per--3983_g750l_cspec.fits,V* V621 Per,nan,NO_REDSHIFT
+hst_stis_vsv621per--3983_e230m_cspec.fits,V* V621 Per,nan,NO_REDSHIFT
+hst_stis_vsv621per--3983_g430l_cspec.fits,V* V621 Per,nan,NO_REDSHIFT
+hst_stis_bclmp77--6022_sg230l_cspec.fits,BCLMP 77,nan,NO_REDSHIFT
+hst_stis_bclmp77--6022_sg140l_cspec.fits,BCLMP 77,nan,NO_REDSHIFT
+hst_stis_bmbh96b365--6464_sg140l_cspec.fits,[MBH96] 365,nan,NO_REDSHIFT
+hst_stis_bvv2006bj074800d5p314647--6218_g750l_cspec.fits,[VV2006] J074800.5+314647,nan,QUERY_ERROR
+hst_stis_psoj100d0778p17d6458--6361_sg140l_cspec.fits,PSO J100.0778+17.6458,nan,QUERY_ERROR
+hst_stis_wiseaj001715d07p184618d0--4598_sg140l_cspec.fits,WISEA J001715.07+184618.0,0.0175090004,SUCCESS
+hst_stis_hs0713p3958--4487_g750l_cspec.fits,HS 0713+3958,nan,QUERY_ERROR
+hst_stis_g2-21--7410_g140m_cspec.fits,G 2-21,nan,QUERY_ERROR
+hst_stis_g250-29--5629_g750m_cspec.fits,G 250-29,nan,QUERY_ERROR
+hst_stis_pg0855p294--5265_e140m_cspec.fits,PG 0855+294,nan,NO_REDSHIFT
+hst_stis_hd28483--4005_e230h_cspec.fits,HD 28483,nan,QUERY_ERROR
+hst_stis_hd28483--4005_sg140l_cspec.fits,HD 28483,nan,QUERY_ERROR
+hst_stis_fbs0212p385--6503_e140m_cspec.fits,FBS 0212+385,nan,NO_REDSHIFT
+hst_stis_s71tau--3932_g230lb_cspec.fits,* 71 Tau,nan,QUERY_ERROR
+hst_stis_s71tau--3932_sg140l_cspec.fits,* 71 Tau,nan,QUERY_ERROR
+hst_stis_s71tau--3932_g430l_cspec.fits,* 71 Tau,nan,QUERY_ERROR
+hst_stis_sdssj084129d78p482548d3--6214_g750l_cspec.fits,SDSS J084129.78+482548.3,nan,QUERY_ERROR
+hst_stis_messier031cbmbt2022b0759--5930_sg140l_cspec.fits,MESSIER 031:[MBT2022] 0759,nan,NO_REDSHIFT
+hst_stis_messier031cbmbt2022b0759--5930_sg230l_cspec.fits,MESSIER 031:[MBT2022] 0759,nan,NO_REDSHIFT
+hst_stis_psoj010d1313p40d7505--5529_sg230l_cspec.fits,PSO J010.1313+40.7505,nan,QUERY_ERROR
+hst_stis_psoj010d1313p40d7505--5529_sg140l_cspec.fits,PSO J010.1313+40.7505,nan,QUERY_ERROR
+hst_stis_bibb2003bsdssj0924p0219c--5245_g430l_cspec.fits,[IBB2003] SDSS J0924+0219 C,nan,QUERY_ERROR
+hst_stis_vsegand--5010_e230m_cspec.fits,V* EG And,nan,NO_REDSHIFT
+hst_stis_vsegand--5010_e140m_cspec.fits,V* EG And,nan,NO_REDSHIFT
+hst_stis_galexj013359d10p303421d3--3958_g430l_cspec.fits,GALEX J013359.10+303421.3,nan,NO_REDSHIFT
+hst_stis_vsuvper--4881_sg140l_cspec.fits,V* UV Per,nan,NO_REDSHIFT
+hst_stis_s10per--5480_e140h_cspec.fits,* 10 Per,nan,QUERY_ERROR
+hst_stis_s10per--5480_e230h_cspec.fits,* 10 Per,nan,QUERY_ERROR
+hst_stis_ptf10acdh--5370_g430l_cspec.fits,PTF10acdh,nan,NO_REDSHIFT
+hst_stis_sdelcet--3981_e230h_cspec.fits,* del Cet,nan,NO_REDSHIFT
+hst_stis_bjsd2012bpc477--5926_sg140l_cspec.fits,[JSD2012] PC 477,nan,QUERY_ERROR
+hst_stis_bjsd2012bpc477--5926_sg230l_cspec.fits,[JSD2012] PC 477,nan,QUERY_ERROR
+hst_stis_cbf142--4700_sg140l_cspec.fits,CBF 142,nan,QUERY_ERROR
+hst_stis_cbf142--4700_sg230l_cspec.fits,CBF 142,nan,QUERY_ERROR
+hst_stis_hd12150--7405_e140m_cspec.fits,HD 12150,nan,QUERY_ERROR
+hst_stis_hd12150--7405_e230m_cspec.fits,HD 12150,nan,QUERY_ERROR
+hst_stis_bhs53bc--5513_g750m_cspec.fits,[HS53] C,nan,QUERY_ERROR
+hst_stis_leda138434--5889_g750m_cspec.fits,LEDA 138434,0.0740712429797016,SUCCESS
+hst_stis_leda138434--5889_g430l_cspec.fits,LEDA 138434,0.0740712429797016,SUCCESS
+hst_stis_vstzper--4192_e140m_cspec.fits,V* TZ Per,nan,NO_REDSHIFT
+hst_stis_ngc2623--6905_g430l_cspec.fits,NGC 2623,0.0185090005,SUCCESS
+hst_stis_hd58727--7130_g140m_cspec.fits,HD 58727,nan,QUERY_ERROR
+hst_stis_hd58727--7130_sg140l_cspec.fits,HD 58727,nan,QUERY_ERROR
+hst_stis_lp349-25--5406_g750m_cspec.fits,LP 349-25,nan,QUERY_ERROR
+hst_stis_vsygem--5960_sg230l_cspec.fits,V* Y Gem,nan,NO_REDSHIFT
+hst_stis_vsygem--5960_sg140l_cspec.fits,V* Y Gem,nan,NO_REDSHIFT
+hst_stis_vsv405aur--4263_e140m_cspec.fits,V* V405 Aur,nan,NO_REDSHIFT
+hst_stis_sepsper--6040_e230m_cspec.fits,* eps Per,nan,NO_REDSHIFT
+hst_stis_mrk1066--4327_g430l_cspec.fits,Mrk 1066,0.0123118507537638,SUCCESS
+hst_stis_mrk1066--4327_g430m_cspec.fits,Mrk 1066,0.0123118507537638,SUCCESS
+hst_stis_bdp6073--5744_e140m_cspec.fits,BD+60 73,nan,NO_REDSHIFT
+hst_stis_sdssj073251d55p353315d3--6524_g750l_cspec.fits,SDSS J073251.55+353315.3,3.0653121,SUCCESS
+hst_stis_sh2-216--4505_e140m_cspec.fits,SH 2-216,nan,QUERY_ERROR
+hst_stis_hd11592--4429_e230m_cspec.fits,HD 11592,nan,QUERY_ERROR
+hst_stis_bvv2006bj080036d0p501044--4719_g230lb_cspec.fits,[VV2006] J080036.0+501044,nan,QUERY_ERROR
+hst_stis_vsyygem--3972_sg140l_cspec.fits,V* YY Gem,nan,NO_REDSHIFT
+hst_stis_bdp56864--5982_e230m_cspec.fits,BD+56 864,nan,QUERY_ERROR
+hst_stis_bdp56864--5982_e140m_cspec.fits,BD+56 864,nan,QUERY_ERROR
+hst_stis_bhs80bb167--6462_sg140l_cspec.fits,[HS80] B167,nan,QUERY_ERROR
+hst_stis_sn2010hs--5362_g430l_cspec.fits,SN 2010hs,0.073,SUCCESS
+hst_stis_bhs80bb7--4249_sg230l_cspec.fits,[HS80] B7,nan,QUERY_ERROR
+hst_stis_bhs80bb7--4249_sg140l_cspec.fits,[HS80] B7,nan,QUERY_ERROR
+hst_stis_4c74d13--5590_g750m_cspec.fits,4C 74.13,0.1683,SUCCESS
+hst_stis_lggsj013309d12p304954d5--4246_sg230l_cspec.fits,LGGS J013309.12+304954.5,nan,QUERY_ERROR
+hst_stis_lggsj013309d12p304954d5--4246_sg140l_cspec.fits,LGGS J013309.12+304954.5,nan,QUERY_ERROR
+hst_stis_vslscam--5109_sg140l_cspec.fits,V* LS Cam,nan,NO_REDSHIFT
+hst_stis_hd1383--4950_e140h_cspec.fits,HD 1383,nan,QUERY_ERROR
+hst_stis_hd1383--4950_e140m_cspec.fits,HD 1383,nan,QUERY_ERROR
+hst_stis_ngc507--4797_g430l_cspec.fits,NGC 507,0.016458,SUCCESS
+hst_stis_18ori--5259_e230h_cspec.fits,18 Ori,nan,NO_REDSHIFT
+hst_stis_18ori--5259_e140h_cspec.fits,18 Ori,nan,NO_REDSHIFT
+hst_stis_hd21847--4001_e230h_cspec.fits,HD 21847,nan,QUERY_ERROR
+hst_stis_hd21847--4001_sg140l_cspec.fits,HD 21847,nan,QUERY_ERROR
+hst_stis_gaiadr3260432974154018304--6843_sg140l_cspec.fits,Gaia DR3 260432974154018304,nan,QUERY_ERROR
+hst_stis_bdp6634a--5628_g750m_cspec.fits,BD+66 34A,nan,QUERY_ERROR
+hst_stis_vsxyper--5617_g230lb_cspec.fits,V* XY Per,nan,NO_REDSHIFT
+hst_stis_vsxyper--5617_e140m_cspec.fits,V* XY Per,nan,NO_REDSHIFT
+hst_stis_ngc2685--4467_g430l_cspec.fits,NGC 2685,0.00289200070536798,SUCCESS
+hst_stis_ngc2685--4467_g750m_cspec.fits,NGC 2685,0.00289200070536798,SUCCESS
+hst_stis_lp415-20--6084_sg230l_cspec.fits,LP 415-20,nan,QUERY_ERROR
+hst_stis_hd242926--5967_e140h_cspec.fits,HD 242926,nan,QUERY_ERROR
+hst_stis_hd242926--5967_e230h_cspec.fits,HD 242926,nan,QUERY_ERROR
+hst_stis_bssa2010b1374--5167_sg140l_cspec.fits,[SSA2010] 1374,-0.000643778703732433,SUCCESS
+hst_stis_bssa2010b1374--5167_sg230l_cspec.fits,[SSA2010] 1374,-0.000643778703732433,SUCCESS
+hst_stis_hd12323--4446_e140m_cspec.fits,HD 12323,nan,QUERY_ERROR
+hst_stis_wiseaj020611d41p490922d7--7411_e230m_cspec.fits,WISEA J020611.41+490922.7,nan,NO_REDSHIFT
+hst_stis_wiseaj020611d41p490922d7--7411_e140m_cspec.fits,WISEA J020611.41+490922.7,nan,NO_REDSHIFT
+hst_stis_sdssj081246d41p200729d9--6525_g430l_cspec.fits,SDSS J081246.41+200729.9,1.4808,SUCCESS
+hst_stis_vsuztaub--4052_g750l_cspec.fits,V* UZ Tau B,nan,QUERY_ERROR
+hst_stis_vsuztaub--4052_g750m_cspec.fits,V* UZ Tau B,nan,QUERY_ERROR
+hst_stis_vsv1104tau--6083_sg230l_cspec.fits,V* V1104 Tau,nan,NO_REDSHIFT
+hst_stis_eggr473--5867_sg230l_cspec.fits,EGGR 473,nan,QUERY_ERROR
+hst_stis_atoj115d9667p27d2109--6564_sg230l_cspec.fits,ATO J115.9667+27.2109,nan,QUERY_ERROR
+hst_stis_atoj115d9667p27d2109--6564_g430l_cspec.fits,ATO J115.9667+27.2109,nan,QUERY_ERROR
+hst_stis_hd41690--7141_e140m_cspec.fits,HD 41690,nan,QUERY_ERROR
+hst_stis_hd41690--7141_e230m_cspec.fits,HD 41690,nan,QUERY_ERROR
+hst_stis_bzk2009b64--4092_sg140l_cspec.fits,[ZK2009] 64,nan,QUERY_ERROR
+hst_stis_bzk2009b64--4092_sg230l_cspec.fits,[ZK2009] 64,nan,QUERY_ERROR
+hst_stis_hd36408b--5103_e140h_cspec.fits,HD 36408B,nan,QUERY_ERROR
+hst_stis_hd36408b--5103_e230h_cspec.fits,HD 36408B,nan,QUERY_ERROR
+hst_stis_ugc1841--5323_g750m_cspec.fits,UGC 1841,0.0209198057944473,SUCCESS
+hst_stis_hd232590--7412_e230m_cspec.fits,HD 232590,nan,QUERY_ERROR
+hst_stis_hd232590--7412_e140m_cspec.fits,HD 232590,nan,QUERY_ERROR
+hst_stis_vsegcnc--4188_sg140l_cspec.fits,V* EG Cnc,0.00025247046,SUCCESS
+hst_stis_hd64090--6425_g140m_cspec.fits,HD 64090,nan,QUERY_ERROR
+hst_stis_ngc524--6411_sg230l_cspec.fits,NGC 524,0.008016,SUCCESS
+hst_stis_vsv410tau--4274_g430l_cspec.fits,V* V410 Tau,nan,NO_REDSHIFT
+hst_stis_vsv410tau--4274_e140m_cspec.fits,V* V410 Tau,nan,NO_REDSHIFT
+hst_stis_galexj024854d9p334545--6395_sg140l_cspec.fits,GALEX J024854.9+334545,nan,QUERY_ERROR
+hst_stis_galexj024854d9p334545--6395_sg230l_cspec.fits,GALEX J024854.9+334545,nan,QUERY_ERROR
+hst_stis_hd233622--4453_e140h_cspec.fits,HD 233622,nan,QUERY_ERROR
+hst_stis_hd233622--4453_e140m_cspec.fits,HD 233622,nan,QUERY_ERROR
+hst_stis_hd233622--4453_e230h_cspec.fits,HD 233622,nan,QUERY_ERROR
+hst_stis_stetper--4433_e230h_cspec.fits,* tet Per,nan,NO_REDSHIFT
+hst_stis_hd16220--4760_e230m_cspec.fits,HD 16220,nan,NO_REDSHIFT
+hst_stis_s74psca--4079_e230h_cspec.fits,* 74 Psc A,nan,QUERY_ERROR
+hst_stis_s74psca--4079_e140h_cspec.fits,* 74 Psc A,nan,QUERY_ERROR
+hst_stis_hd30738--4004_sg140l_cspec.fits,HD 30738,nan,QUERY_ERROR
+hst_stis_hd30738--4004_e230h_cspec.fits,HD 30738,nan,QUERY_ERROR
+hst_stis_bfs95bbl109-1--6021_sg230l_cspec.fits,[FS95b] L109-1,nan,QUERY_ERROR
+hst_stis_bfs95bbl109-1--6021_sg140l_cspec.fits,[FS95b] L109-1,nan,QUERY_ERROR
+hst_stis_qsoj0806p5041--4720_sg230l_cspec.fits,QSO J0806+5041,nan,QUERY_ERROR
+hst_stis_hd29441--6113_e140m_cspec.fits,HD 29441,nan,QUERY_ERROR
+hst_stis_psoj009d9362p40d3489--5527_sg140l_cspec.fits,PSO J009.9362+40.3489,nan,QUERY_ERROR
+hst_stis_psoj009d9362p40d3489--5527_sg230l_cspec.fits,PSO J009.9362+40.3489,nan,QUERY_ERROR
+hst_stis_hd14434--4448_e230h_cspec.fits,HD 14434,nan,NO_REDSHIFT
+hst_stis_hd14434--4448_e140m_cspec.fits,HD 14434,nan,NO_REDSHIFT
+hst_stis_qsob0824p110--4558_sg230l_cspec.fits,QSO B0824+110,nan,QUERY_ERROR
+hst_stis_schi02ori--6826_e230h_cspec.fits,* chi02 Ori,nan,QUERY_ERROR
+hst_stis_schi02ori--6826_e140h_cspec.fits,* chi02 Ori,nan,QUERY_ERROR
+hst_stis_vseyhya--5961_sg230l_cspec.fits,V* EY Hya,nan,NO_REDSHIFT
+hst_stis_vseyhya--5961_sg140l_cspec.fits,V* EY Hya,nan,NO_REDSHIFT
+hst_stis_2massj01333938p3031251--3957_g430l_cspec.fits,2MASS J01333938+3031251,nan,NO_REDSHIFT
+hst_stis_2massj08453328p4749345--6532_sg230l_cspec.fits,2MASS J08453328+4749345,0.30196166,SUCCESS
+hst_stis_vsqrand--4013_e140m_cspec.fits,V* QR And,nan,NO_REDSHIFT
+hst_stis_vsqrand--4013_e230m_cspec.fits,V* QR And,nan,NO_REDSHIFT
+hst_stis_eggr290--5871_sg230l_cspec.fits,EGGR 290,nan,QUERY_ERROR
+hst_stis_d33j013342d1p304729d7--6020_sg140l_cspec.fits,D33 J013342.1+304729.7,nan,QUERY_ERROR
+hst_stis_d33j013342d1p304729d7--6020_sg230l_cspec.fits,D33 J013342.1+304729.7,nan,QUERY_ERROR
+hst_stis_2masswj0920122p351742--4858_g750l_cspec.fits,2MASSW J0920122+351742,nan,QUERY_ERROR
+hst_stis_lawd23--5713_e230h_cspec.fits,LAWD 23,nan,QUERY_ERROR
+hst_stis_atoj080d4857p43d9894--6328_g750l_cspec.fits,ATO J080.4857+43.9894,nan,QUERY_ERROR
+hst_stis_atoj080d4857p43d9894--6328_g430l_cspec.fits,ATO J080.4857+43.9894,nan,QUERY_ERROR
+hst_stis_atoj080d4857p43d9894--6328_sg230l_cspec.fits,ATO J080.4857+43.9894,nan,QUERY_ERROR
+hst_stis_2massij0859463p274534--6533_sg230l_cspec.fits,2MASSI J0859463+274534,0.24393107,SUCCESS
+hst_stis_wiseaj052736d13p344519d0--7449_e140m_cspec.fits,WISEA J052736.13+344519.0,nan,NO_REDSHIFT
+hst_stis_wiseaj052736d13p344519d0--7449_e230m_cspec.fits,WISEA J052736.13+344519.0,nan,NO_REDSHIFT
+hst_stis_bjsd2015bap955--3953_sg140l_cspec.fits,[JSD2015] AP 955,nan,QUERY_ERROR
+hst_stis_bjsd2015bap955--3953_sg230l_cspec.fits,[JSD2015] AP 955,nan,QUERY_ERROR
+hst_stis_bjsd2015bap955--3953_g430l_cspec.fits,[JSD2015] AP 955,nan,QUERY_ERROR
+hst_stis_lggsj004051d59p403303d0--5515_g750m_cspec.fits,LGGS J004051.59+403303.0,nan,QUERY_ERROR
+hst_stis_us796--4058_g230mb_cspec.fits,US 796,1.95383,SUCCESS
+hst_stis_g107-70--5576_sg230l_cspec.fits,G 107-70,nan,QUERY_ERROR
+hst_stis_g107-70--5576_g430l_cspec.fits,G 107-70,nan,QUERY_ERROR
+hst_stis_g107-70--5576_g750l_cspec.fits,G 107-70,nan,QUERY_ERROR
+hst_stis_lp415-543--6074_sg230l_cspec.fits,LP 415-543,nan,QUERY_ERROR
+hst_stis_pg0839p399--4025_e140m_cspec.fits,PG 0839+399,nan,NO_REDSHIFT
+hst_stis_hs0505p0112--4493_e140m_cspec.fits,HS 0505+0112,nan,QUERY_ERROR
+hst_stis_tyc110-755-1--6204_sg140l_cspec.fits,TYC 110-755-1,nan,QUERY_ERROR
+hst_stis_sdssj011341d11p010608d5--6333_sg140l_cspec.fits,SDSS J011341.11+010608.5,0.281,SUCCESS
+hst_stis_hd16399--4432_e230m_cspec.fits,HD 16399,nan,NO_REDSHIFT
+hst_stis_setaaur--5249_e140h_cspec.fits,* eta Aur,nan,NO_REDSHIFT
+hst_stis_qsoj0134p0051--5025_sg230l_cspec.fits,QSO J0134+0051,nan,QUERY_ERROR
+hst_stis_hd166--4416_e230h_cspec.fits,HD 166,nan,NO_REDSHIFT
+hst_stis_hd166--4416_e140m_cspec.fits,HD 166,nan,NO_REDSHIFT
+hst_stis_at2018gkq--7019_g430l_cspec.fits,AT 2018gkq,nan,QUERY_ERROR
+hst_stis_atoj116d8200p42d8136--4918_sg140l_cspec.fits,ATO J116.8200+42.8136,nan,QUERY_ERROR
+hst_stis_ngc2841--4097_g750m_cspec.fits,NGC 2841,0.002118,SUCCESS
+hst_stis_setaari--4430_e230h_cspec.fits,* eta Ari,nan,NO_REDSHIFT
+hst_stis_blhk2017b246--5514_g750m_cspec.fits,[LHK2017] 246,nan,QUERY_ERROR
+hst_stis_alpha-cmi-b-offset--3931_g430l_cspec.fits,ALPHA-CMI-B-OFFSET,nan,QUERY_ERROR
+hst_stis_alpha-cmi-b-offset--3931_g750l_cspec.fits,ALPHA-CMI-B-OFFSET,nan,QUERY_ERROR
+hst_stis_alpha-cmi-b-offset--3931_g230lb_cspec.fits,ALPHA-CMI-B-OFFSET,nan,QUERY_ERROR
+hst_stis_alpha-cmi-b-offset--3931_g430m_cspec.fits,ALPHA-CMI-B-OFFSET,nan,QUERY_ERROR
+hst_stis_alpha-cmi-b-offset--3931_g750m_cspec.fits,ALPHA-CMI-B-OFFSET,nan,QUERY_ERROR
+hst_stis_hd4539--5177_e140m_cspec.fits,HD 4539,nan,QUERY_ERROR
+hst_stis_hd4539--5177_e230m_cspec.fits,HD 4539,nan,QUERY_ERROR
+hst_stis_hd4539--5177_g430l_cspec.fits,HD 4539,nan,QUERY_ERROR
+hst_stis_eggr485--5381_sg230l_cspec.fits,EGGR 485,nan,QUERY_ERROR
+hst_stis_bdp371713b--7476_sg140l_cspec.fits,BD+37 1713b,nan,QUERY_ERROR
+hst_stis_bdp371713b--7476_g140m_cspec.fits,BD+37 1713b,nan,QUERY_ERROR
+hst_stis_hd47432--6825_e140h_cspec.fits,HD 47432,nan,NO_REDSHIFT
+hst_stis_hd47432--6825_e230h_cspec.fits,HD 47432,nan,NO_REDSHIFT
+hst_stis_ba1-118--5532_sg140l_cspec.fits,BA 1-118,nan,QUERY_ERROR
+hst_stis_ba1-118--5532_sg230l_cspec.fits,BA 1-118,nan,QUERY_ERROR
+hst_stis_2massj01333949p3045405--5520_sg230l_cspec.fits,2MASS J01333949+3045405,nan,NO_REDSHIFT
+hst_stis_2massj01333949p3045405--5520_sg140l_cspec.fits,2MASS J01333949+3045405,nan,NO_REDSHIFT
+hst_stis_2massj01333949p3045405--5520_g750m_cspec.fits,2MASS J01333949+3045405,nan,NO_REDSHIFT
+hst_stis_bhs80bb517--4247_sg230l_cspec.fits,[HS80] B517,nan,QUERY_ERROR
+hst_stis_bhs80bb517--4247_sg140l_cspec.fits,[HS80] B517,nan,QUERY_ERROR
+hst_stis_ngc2805--4738_g430l_cspec.fits,NGC 2805,0.005779,SUCCESS
+hst_stis_setacas--4428_e230h_cspec.fits,* eta Cas,nan,NO_REDSHIFT
+hst_stis_vsbggem--4808_sg140l_cspec.fits,V* BG Gem,nan,NO_REDSHIFT
+hst_stis_vsbggem--4808_sg230l_cspec.fits,V* BG Gem,nan,NO_REDSHIFT
+hst_stis_hd29225--4003_sg140l_cspec.fits,HD 29225,nan,QUERY_ERROR
+hst_stis_hd29225--4003_e230h_cspec.fits,HD 29225,nan,QUERY_ERROR
+hst_stis_bvv2006bj090408d7p333205--6215_g750l_cspec.fits,[VV2006] J090408.7+333205,nan,QUERY_ERROR
+hst_stis_tyc3814-1598-1--7135_e230m_cspec.fits,TYC 3814-1598-1,nan,QUERY_ERROR
+hst_stis_hd28911--5301_e230h_cspec.fits,HD 28911,nan,QUERY_ERROR
+hst_stis_vscooria--4288_sg140l_cspec.fits,V* CO Ori A,nan,QUERY_ERROR
+hst_stis_vscooria--4288_sg230l_cspec.fits,V* CO Ori A,nan,QUERY_ERROR
+hst_stis_sn2024pso--6541_g750l_cspec.fits,SN 2024pso,0.018,SUCCESS
+hst_stis_sn2024pso--6541_g430l_cspec.fits,SN 2024pso,0.018,SUCCESS
+hst_stis_sn2024pso--6541_g230lb_cspec.fits,SN 2024pso,0.018,SUCCESS
+hst_stis_bvv2006bj095324d6p635103--5422_sg230l_cspec.fits,[VV2006] J095324.6+635103,nan,QUERY_ERROR
+hst_stis_pg0948p534--4149_e140m_cspec.fits,PG 0948+534,nan,NO_REDSHIFT
+hst_stis_3c184d1--4973_g750l_cspec.fits,3C 184.1,0.118115,SUCCESS
+hst_stis_3c184d1--4973_g430l_cspec.fits,3C 184.1,0.118115,SUCCESS
+hst_stis_mrk586--4660_g230mb_cspec.fits,MRK586,0.155540004,SUCCESS
+hst_stis_lggsj004037d92p404333d3--5531_sg230l_cspec.fits,LGGS J004037.92+404333.3,nan,QUERY_ERROR
+hst_stis_lggsj004037d92p404333d3--5531_sg140l_cspec.fits,LGGS J004037.92+404333.3,nan,QUERY_ERROR
+hst_stis_2massj03590748p5714117--5983_e140m_cspec.fits,2MASS J03590748+5714117,nan,NO_REDSHIFT
+hst_stis_2massj03590748p5714117--5983_e230m_cspec.fits,2MASS J03590748+5714117,nan,NO_REDSHIFT
+hst_stis_bdp051668--6013_e140m_cspec.fits,BD+05 1668,nan,QUERY_ERROR
+hst_stis_bdp051668--6013_e230h_cspec.fits,BD+05 1668,nan,QUERY_ERROR
+hst_stis_sn2001eh--4824_sg140l_cspec.fits,SN 2001eh,0.036,SUCCESS
+hst_stis_sn2001eh--4824_g430l_cspec.fits,SN 2001eh,0.036,SUCCESS
+hst_stis_stkm1-237--7409_g140m_cspec.fits,StKM 1-237,nan,QUERY_ERROR
+hst_stis_stkm1-237--7409_sg140l_cspec.fits,StKM 1-237,nan,QUERY_ERROR
+hst_stis_ngc428--4734_g430l_cspec.fits,NGC 428,0.003853,SUCCESS
+hst_stis_s101tau--4000_sg140l_cspec.fits,* 101 Tau,nan,QUERY_ERROR
+hst_stis_s101tau--4000_e230h_cspec.fits,* 101 Tau,nan,QUERY_ERROR
+hst_stis_vsopand--4481_g230m_cspec.fits,V* OP And,nan,NO_REDSHIFT
+hst_stis_d31j004444d5p412803d9--5518_g750m_cspec.fits,D31 J004444.5+412803.9,nan,QUERY_ERROR
+hst_stis_bvv2006bj075350d6p424743--6220_g750l_cspec.fits,[VV2006] J075350.6+424743,nan,QUERY_ERROR
+hst_stis_hd28568--3999_e230h_cspec.fits,HD 28568,nan,QUERY_ERROR
+hst_stis_hd28568--3999_e140m_cspec.fits,HD 28568,nan,QUERY_ERROR
+hst_stis_vsv1070tau--4044_g430l_cspec.fits,V* V1070 Tau,nan,NO_REDSHIFT
+hst_stis_vsv1070tau--4044_g750l_cspec.fits,V* V1070 Tau,nan,NO_REDSHIFT
+hst_stis_vsv1070tau--4044_sg140l_cspec.fits,V* V1070 Tau,nan,NO_REDSHIFT
+hst_stis_sksiper--5892_g750m_cspec.fits,* ksi Per,nan,QUERY_ERROR
+hst_stis_sksiper--5892_e140m_cspec.fits,* ksi Per,nan,QUERY_ERROR
+hst_stis_ugc2773--5957_sg140l_cspec.fits,UGC 2773,0.000771,SUCCESS
+hst_stis_vsbycas--6153_sg140l_cspec.fits,V* BY Cas,nan,NO_REDSHIFT
+hst_stis_3c9--4552_g430l_cspec.fits,3C 9,2.0197585,SUCCESS
+hst_stis_psoj010d1441p40d7239--5530_sg230l_cspec.fits,PSO J010.1441+40.7239,nan,QUERY_ERROR
+hst_stis_psoj010d1441p40d7239--5530_sg140l_cspec.fits,PSO J010.1441+40.7239,nan,QUERY_ERROR
+hst_stis_s14aurb--5574_g750m_cspec.fits,* 14 Aur B,nan,QUERY_ERROR
+hst_stis_s14aurb--5574_g430l_cspec.fits,* 14 Aur B,nan,QUERY_ERROR
+hst_stis_s14aurb--5574_e230h_cspec.fits,* 14 Aur B,nan,QUERY_ERROR
+hst_stis_spid01uma--0117_e230h_cspec.fits,* pi.01 UMa,nan,QUERY_ERROR
+hst_stis_spid01uma--0117_e140m_cspec.fits,* pi.01 UMa,nan,QUERY_ERROR
+hst_stis_lp247-13--5945_sg140l_cspec.fits,LP 247-13,nan,QUERY_ERROR
+hst_stis_wiseaj021432d96p551901d6--7433_e140m_cspec.fits,WISEA J021432.96+551901.6,nan,NO_REDSHIFT
+hst_stis_wiseaj021432d96p551901d6--7433_e230m_cspec.fits,WISEA J021432.96+551901.6,nan,NO_REDSHIFT
+hst_stis_lbqs0018p0026--5019_sg230l_cspec.fits,LBQS 0018+0026,1.2445642,SUCCESS
+hst_stis_hg7-150--6075_sg230l_cspec.fits,HG 7-150,nan,QUERY_ERROR
+hst_stis_d33j013345d0p303616d8--4091_sg140l_cspec.fits,D33 J013345.0+303616.8,nan,QUERY_ERROR
+hst_stis_smudleo--5182_e230h_cspec.fits,* mu. Leo,nan,QUERY_ERROR
+hst_stis_s41ari--5702_e140m_cspec.fits,* 41 Ari,nan,QUERY_ERROR
+hst_stis_s41ari--5702_e230h_cspec.fits,* 41 Ari,nan,QUERY_ERROR
+hst_stis_leda2566--4590_sg140l_cspec.fits,LEDA 2566,0.0181189999,SUCCESS
+hst_stis_hd17156--6684_g140m_cspec.fits,HD 17156,nan,QUERY_ERROR
+hst_stis_bdp022056--7232_g140m_cspec.fits,BD+02 2056,nan,QUERY_ERROR
+hst_stis_hd21279--5485_e140h_cspec.fits,HD 21279,nan,QUERY_ERROR
+hst_stis_wiseaj053330d76p243743d3--7128_e140h_cspec.fits,WISEA J053330.76+243743.3,nan,NO_REDSHIFT
+hst_stis_sstsl2j004543d50p414513d2--5921_sg140l_cspec.fits,SSTSL2 J004543.50+414513.2,nan,NO_REDSHIFT
+hst_stis_sstsl2j004543d50p414513d2--5921_sg230l_cspec.fits,SSTSL2 J004543.50+414513.2,nan,NO_REDSHIFT
+hst_stis_hd265435--7123_e140m_cspec.fits,HD 265435,nan,QUERY_ERROR
+hst_stis_pmj04343p4302--6410_e230m_cspec.fits,PM J04343+4302,nan,QUERY_ERROR
+hst_stis_vsmucam--5113_sg140l_cspec.fits,V* MU Cam,nan,NO_REDSHIFT
+hst_stis_lbqs0018p0047--5018_sg230l_cspec.fits,LBQS 0018+0047,1.8222543,SUCCESS
+hst_stis_lbqs0018p0047--5018_g430l_cspec.fits,LBQS 0018+0047,1.8222543,SUCCESS
+hst_stis_bcm81b13--6465_sg140l_cspec.fits,[CM81] 13,nan,NO_REDSHIFT
+hst_stis_dmsngc6042a--6463_sg140l_cspec.fits,DMS NGC 604 2a,nan,QUERY_ERROR
+hst_stis_hd10125--6656_e140m_cspec.fits,HD 10125,nan,QUERY_ERROR
+hst_stis_hd10125--6656_e230m_cspec.fits,HD 10125,nan,QUERY_ERROR
+hst_stis_wiseaj004112d15p393613d6--4040_e230h_cspec.fits,WISEA J004112.15+393613.6,nan,NO_REDSHIFT
+hst_stis_wiseaj004112d15p393613d6--4040_e140h_cspec.fits,WISEA J004112.15+393613.6,nan,NO_REDSHIFT
+hst_stis_rxj0944d5p0357--4910_sg140l_cspec.fits,RX J0944.5+0357,9.8e-05,SUCCESS
+hst_stis_galexj013304d37p302851d3--4701_sg230l_cspec.fits,GALEX J013304.37+302851.3,nan,NO_REDSHIFT
+hst_stis_galexj013304d37p302851d3--4701_sg140l_cspec.fits,GALEX J013304.37+302851.3,nan,NO_REDSHIFT
+hst_stis_hd29419--4006_e230h_cspec.fits,HD 29419,nan,NO_REDSHIFT
+hst_stis_hd29419--4006_sg140l_cspec.fits,HD 29419,nan,NO_REDSHIFT
+hst_stis_sdssj083531d09p252808d7--6549_g750l_cspec.fits,SDSS J083531.09+252808.7,1.024,SUCCESS
+hst_stis_vsv371ori--6806_g230lb_cspec.fits,V* V371 Ori,nan,NO_REDSHIFT
+hst_stis_vsv371ori--6806_g430l_cspec.fits,V* V371 Ori,nan,NO_REDSHIFT
+hst_stis_us987--4721_sg230l_cspec.fits,US 987,1.8962916,SUCCESS
+hst_stis_tyc4544-2658-1--6641_e140m_cspec.fits,TYC 4544-2658-1,nan,QUERY_ERROR
+hst_stis_uvqsj045147d35p304713d0--4045_g750m_cspec.fits,UVQS J045147.35+304713.0,nan,QUERY_ERROR
+hst_stis_uvqsj045147d35p304713d0--4045_g750l_cspec.fits,UVQS J045147.35+304713.0,nan,QUERY_ERROR
+hst_stis_bvv2006bj095632d5p512824--6157_sg230l_cspec.fits,[VV2006] J095632.5+512824,nan,QUERY_ERROR
+hst_stis_lp246-31--6076_sg230l_cspec.fits,LP 246-31,nan,QUERY_ERROR
+hst_stis_namengc1569clsb--4170_g750m_cspec.fits,NAME NGC 1569 CL* B,nan,QUERY_ERROR
+hst_stis_namengc1569clsb--4170_g430l_cspec.fits,NAME NGC 1569 CL* B,nan,QUERY_ERROR
+hst_stis_namengc1569clsb--4170_g750l_cspec.fits,NAME NGC 1569 CL* B,nan,QUERY_ERROR
+hst_stis_qsoj0110p0019--5021_sg230l_cspec.fits,QSO J0110+0019,nan,QUERY_ERROR
+hst_stis_bdlw2014bm31c--6028_sg230l_cspec.fits,[DLW2014] M31 C,nan,QUERY_ERROR
+hst_stis_wiseaj095049d24p115032d7--5252_e140h_cspec.fits,WISEA J095049.24+115032.7,nan,NO_REDSHIFT
+hst_stis_wiseaj095049d24p115032d7--5252_e230h_cspec.fits,WISEA J095049.24+115032.7,nan,NO_REDSHIFT
+hst_stis_vsfscet--3930_e140m_cspec.fits,V* FS Cet,nan,NO_REDSHIFT
+hst_stis_pg0749p658--5178_e230m_cspec.fits,PG 0749+658,nan,NO_REDSHIFT
+hst_stis_hs0805p3822--5114_sg140l_cspec.fits,HS 0805+3822,nan,QUERY_ERROR
+hst_stis_ucac4524-042847--6492_e140m_cspec.fits,UCAC4 524-042847,nan,QUERY_ERROR
+hst_stis_pmj08024p6447--6662_g140m_cspec.fits,PM J08024+6447,nan,QUERY_ERROR
+hst_stis_iras07559p5058--5751_g430m_cspec.fits,IRAS 07559+5058,0.05436408,SUCCESS
+hst_stis_vsfqtaub--4047_g750l_cspec.fits,V* FQ Tau B,nan,QUERY_ERROR
+hst_stis_vsfqtaub--4047_g750m_cspec.fits,V* FQ Tau B,nan,QUERY_ERROR
+hst_stis_at2021ehb--6334_sg140l_cspec.fits,AT 2021ehb,0.018,SUCCESS
+hst_stis_s13mon--3984_e140h_cspec.fits,* 13 Mon,nan,QUERY_ERROR
+hst_stis_messier031cbmbt2022b1048--5929_sg140l_cspec.fits,MESSIER 031:[MBT2022] 1048,nan,NO_REDSHIFT
+hst_stis_messier031cbmbt2022b1048--5929_sg230l_cspec.fits,MESSIER 031:[MBT2022] 1048,nan,NO_REDSHIFT
+hst_stis_wiseaj021129d69p560931d6--4447_e140m_cspec.fits,WISEA J021129.69+560931.6,nan,NO_REDSHIFT
+hst_stis_fbs0702p616--6496_e140m_cspec.fits,FBS 0702+616,nan,NO_REDSHIFT
+hst_stis_lawd11--6511_sg230l_cspec.fits,LAWD 11,nan,QUERY_ERROR
+hst_stis_feige20--4055_e140m_cspec.fits,Feige 20,nan,NO_REDSHIFT
+hst_stis_feige20--4055_g430l_cspec.fits,Feige 20,nan,NO_REDSHIFT
+hst_stis_feige20--4055_g230lb_cspec.fits,Feige 20,nan,NO_REDSHIFT
+hst_stis_ton21--4147_e140m_cspec.fits,Ton 21,nan,QUERY_ERROR
+hst_stis_icrfj083052d0p241059--4980_g230mb_cspec.fits,ICRF J083052.0+241059,0.9387705,SUCCESS
+hst_stis_wiseaj045003d60p082428d1--6823_e140h_cspec.fits,WISEA J045003.60+082428.1,nan,NO_REDSHIFT
+hst_stis_wiseaj045003d60p082428d1--6823_e230h_cspec.fits,WISEA J045003.60+082428.1,nan,NO_REDSHIFT
+hst_stis_ngc1589--5506_sg140l_cspec.fits,NGC 1589,0.012662,SUCCESS
+hst_stis_qsob0454p0356--4057_g230m_cspec.fits,QSO B0454+0356,nan,QUERY_ERROR
+hst_stis_us737--5848_g230lb_cspec.fits,US 737,0.4575207,SUCCESS
+hst_stis_hz14--6512_g750l_cspec.fits,HZ 14,nan,QUERY_ERROR
+hst_stis_hz14--6512_g430l_cspec.fits,HZ 14,nan,QUERY_ERROR
+hst_stis_hz14--6512_sg140l_cspec.fits,HZ 14,nan,QUERY_ERROR
+hst_stis_hz14--6512_sg230l_cspec.fits,HZ 14,nan,QUERY_ERROR
+hst_stis_pg0833p699--5606_e140m_cspec.fits,PG0833+699,nan,NO_REDSHIFT
+hst_stis_pmj06589p2842--6867_g140m_cspec.fits,PM J06589+2842,nan,QUERY_ERROR
+hst_stis_pmj06589p2842--6867_sg140l_cspec.fits,PM J06589+2842,nan,QUERY_ERROR
+hst_stis_vsdvuma--5116_sg140l_cspec.fits,V* DV UMa,0.00042118505,SUCCESS
+hst_stis_szetper--4497_e140h_cspec.fits,* zet Per,nan,NO_REDSHIFT
+hst_stis_s139tau--6824_e140h_cspec.fits,* 139 Tau,nan,QUERY_ERROR
+hst_stis_s139tau--6824_e230h_cspec.fits,* 139 Tau,nan,QUERY_ERROR
+hst_stis_2masxj02014911p2409101--4592_sg140l_cspec.fits,2MASX J02014911+2409101,0.0165060856867854,SUCCESS
+hst_stis_vsgwori--4289_sg230l_cspec.fits,V* GW Ori,nan,NO_REDSHIFT
+hst_stis_vsgwori--4289_sg140l_cspec.fits,V* GW Ori,nan,NO_REDSHIFT
+hst_stis_vsv392per--6142_g430l_cspec.fits,V* V392 Per,nan,NO_REDSHIFT
+hst_stis_lggsj013433d10p304659d0--6466_sg140l_cspec.fits,LGGS J013433.10+304659.0,nan,QUERY_ERROR
+hst_stis_mrk1506--4422_g430l_cspec.fits,Mrk 1506,0.0330099985,SUCCESS
+hst_stis_mrk1506--4422_g750l_cspec.fits,Mrk 1506,0.0330099985,SUCCESS
+hst_stis_ic0356--5387_g750m_cspec.fits,IC 0356,0.002985,SUCCESS
+hst_stis_bssa2010b1637--4704_sg230l_cspec.fits,[SSA2010] 1637,nan,NO_REDSHIFT
+hst_stis_bssa2010b1637--4704_sg140l_cspec.fits,[SSA2010] 1637,nan,NO_REDSHIFT
+hst_stis_mrk573--4631_g750m_cspec.fits,Mrk 573,0.017212,SUCCESS
+hst_stis_mrk573--4631_g430l_cspec.fits,Mrk 573,0.017212,SUCCESS
+hst_stis_sn2001ex--4520_g430l_cspec.fits,SN 2001ex,0.026,SUCCESS
+hst_stis_vsv827tau--5144_g430l_cspec.fits,V* V827 Tau,nan,NO_REDSHIFT
+hst_stis_vsv827tau--5144_sg140l_cspec.fits,V* V827 Tau,nan,NO_REDSHIFT
+hst_stis_wiseaj071431d28p135136d6--6102_sg140l_cspec.fits,WISEA J071431.28+135136.6,nan,NO_REDSHIFT
+hst_stis_wiseaj071431d28p135136d6--6102_g750l_cspec.fits,WISEA J071431.28+135136.6,nan,NO_REDSHIFT
+hst_stis_ngc2552--4736_g430l_cspec.fits,NGC 2552,0.001748,SUCCESS
+hst_stis_ugc3574--4735_g430l_cspec.fits,UGC 3574,0.00477997348418952,SUCCESS
+hst_stis_sbss0945p578--5664_sg140l_cspec.fits,SBSS 0945+578,nan,QUERY_ERROR
+hst_stis_sbss0945p578--5664_sg230l_cspec.fits,SBSS 0945+578,nan,QUERY_ERROR
+hst_stis_psoj009d9925p40d3913--5528_sg140l_cspec.fits,PSO J009.9925+40.3913,nan,QUERY_ERROR
+hst_stis_psoj009d9925p40d3913--5528_sg230l_cspec.fits,PSO J009.9925+40.3913,nan,QUERY_ERROR
+hst_stis_hd46150--7144_e230h_cspec.fits,HD 46150,nan,NO_REDSHIFT
+hst_stis_hd46150--7144_e140h_cspec.fits,HD 46150,nan,NO_REDSHIFT
+hst_stis_hd12993--7413_e140m_cspec.fits,HD 12993,nan,QUERY_ERROR
+hst_stis_hd12993--7413_e230m_cspec.fits,HD 12993,nan,QUERY_ERROR
+hst_stis_qsoj0749p2255--6212_g750l_cspec.fits,QSO J0749+2255,nan,QUERY_ERROR
+hst_stis_vsv959mon--5646_e140m_cspec.fits,V* V959 Mon,nan,NO_REDSHIFT
+hst_stis_vsv959mon--5646_g750l_cspec.fits,V* V959 Mon,nan,NO_REDSHIFT
+hst_stis_vsv959mon--5646_g430l_cspec.fits,V* V959 Mon,nan,NO_REDSHIFT
+hst_stis_vsv959mon--5646_e230m_cspec.fits,V* V959 Mon,nan,NO_REDSHIFT
+hst_stis_bol23--5145_g750m_cspec.fits,Bol 23,-0.001504,SUCCESS
+hst_stis_10wnm--5363_g430l_cspec.fits,10WNM,nan,QUERY_ERROR
+hst_stis_wiseaj002811d13p640751d7--6595_g750l_cspec.fits,WISEA J002811.13+640751.7,nan,NO_REDSHIFT
+hst_stis_wiseaj002811d13p640751d7--6595_g430l_cspec.fits,WISEA J002811.13+640751.7,nan,NO_REDSHIFT
+hst_stis_wiseaj002811d13p640751d7--6595_sg140l_cspec.fits,WISEA J002811.13+640751.7,nan,NO_REDSHIFT
+hst_stis_wiseaj002811d13p640751d7--6595_sg230l_cspec.fits,WISEA J002811.13+640751.7,nan,NO_REDSHIFT
+hst_stis_bvv2006bj075502d7p264612--6548_g750l_cspec.fits,[VV2006] J075502.7+264612,nan,QUERY_ERROR
+hst_stis_mac1-159--4093_sg140l_cspec.fits,MAC 1-159,nan,QUERY_ERROR
+hst_stis_hd24357--6059_g230m_cspec.fits,HD 24357,nan,NO_REDSHIFT
+hst_stis_qsob0250p0055--5031_sg230l_cspec.fits,QSO B0250+0055,nan,QUERY_ERROR
+hst_stis_wiseaj060552d45p481457d4--5398_e140h_cspec.fits,WISEA J060552.45+481457.4,nan,NO_REDSHIFT
+hst_stis_qsoj0106p0105--5020_sg230l_cspec.fits,QSO J0106+0105,nan,QUERY_ERROR
+hst_stis_bvv2006bj083510d4p035901--5846_g230lb_cspec.fits,[VV2006] J083510.4+035901,nan,QUERY_ERROR
+hst_stis_icrfj041340d3p111214--4972_g750l_cspec.fits,ICRF J041340.3+111214,0.3068,SUCCESS
+hst_stis_icrfj041340d3p111214--4972_g430l_cspec.fits,ICRF J041340.3+111214,0.3068,SUCCESS
+hst_stis_icrfj041340d3p111214--4972_g750m_cspec.fits,ICRF J041340.3+111214,0.3068,SUCCESS
+hst_stis_hd13866--7450_e230m_cspec.fits,HD 13866,nan,QUERY_ERROR
+hst_stis_hd13866--7450_e140m_cspec.fits,HD 13866,nan,QUERY_ERROR
+hst_stis_vsv826tau--5142_sg140l_cspec.fits,V* V826 Tau,nan,NO_REDSHIFT
+hst_stis_vsv826tau--5142_g430l_cspec.fits,V* V826 Tau,nan,NO_REDSHIFT
+hst_stis_hd74721--5179_e230m_cspec.fits,HD 74721,nan,NO_REDSHIFT
+hst_stis_vsgycnc--5108_sg140l_cspec.fits,V* GY Cnc,-0.00024373678,SUCCESS
+hst_stis_hd37394--4647_e140m_cspec.fits,HD 37394,nan,NO_REDSHIFT
+hst_stis_hd37394--4647_e230h_cspec.fits,HD 37394,nan,NO_REDSHIFT
+hst_stis_hd37394--4647_e230m_cspec.fits,HD 37394,nan,NO_REDSHIFT
+hst_stis_at2018hco--6145_sg230l_cspec.fits,AT 2018hco,0.088,SUCCESS
+hst_stis_at2018hco--6145_sg140l_cspec.fits,AT 2018hco,0.088,SUCCESS
+hst_stis_vsaeaur--4337_e230h_cspec.fits,V* AE Aur,nan,NO_REDSHIFT
+hst_stis_hd6226--6091_e230m_cspec.fits,HD 6226,nan,QUERY_ERROR
+hst_stis_hd6226--6091_e140m_cspec.fits,HD 6226,nan,QUERY_ERROR
+hst_stis_bamb2011bhii3226--5931_sg230l_cspec.fits,[AMB2011] HII 3226,nan,QUERY_ERROR
+hst_stis_bamb2011bhii3226--5931_sg140l_cspec.fits,[AMB2011] HII 3226,nan,QUERY_ERROR
+hst_stis_fbs0706p407--6490_e140m_cspec.fits,FBS 0706+407,nan,NO_REDSHIFT

@@ -10,6 +10,7 @@ requires-python = ">=3.14"
 dependencies = [
     "astropy>=8.0.1",
     "astroquery>=0.4.12",
+    "corner>=2.3.0",
     "emcee>=3.1.6",
     "ipykernel>=7.3.0",
     "matplotlib>=3.11.1",
@@ -26,3 +27,8 @@ comp-astro = "comp_astro:main"
 [build-system]
 requires = ["uv_build>=0.12.5,<0.13.0"]
 build-backend = "uv_build"
+
+[tool.uv.workspace]
+members = [
+    "FINAL_PROJECT",
+]

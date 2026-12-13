@@ -1,0 +1,146 @@
+SIMPLE  =                    T / conforms to FITS standard                      BITPIX  =                    8 / array data type                                NAXIS   =                    0 / number of array dimensions                     EXTEND  =                    T                                                  NEXTEND =                    3                                                  FITS_VER= 'Definition of the Flexible Image Transport System (FITS) v4.0 &'     CONTINUE  'https://fits.gsfc.nasa.gov/standard40/fits_standard40aa-le.pdf'      FITS_SW = 'astropy.io.fits v8.0.1' / FITS file creation software                ORIGIN  = 'Space Telescope Science Institute' / FITS file originator            DATE    = '2026-11-30'         / Date this file was written                     FILENAME= 'hst_stis_2massj04312405p1800215--4396_sg140l_cspec.fits' / Name of thIPPPSSOO= 'N/A     '           / IPPP or IPPPSS for product                     TELESCOP= 'HST     '           / Telescope used to acquire data                                                                                                                       / SCIENCE INSTRUMENT CONFIGURATION                        INSTRUME= 'STIS    '           / Instrument used to acquire data                DETECTOR= 'FUV-MAMA'           / Detector or channel used to acquire data       NUM_EXP =                    3 / Number of exposures combined                   GRATING = 'G140L   '           / Grating(s) used                                CENWAVE =                 1425 / Central wavelength setting for disperser       SPORDER =                    1 / Spectral order                                 APERTURE= '52X0.5  '           / Identifier(s) of entrance aperture             OBSMODE = 'TIME-TAG'           / Instrument operating mode (ACCUM | TIME-TAG)                                                                                                         / TARGET INFORMATION                                      TARGNAME= '2MASS J04312405+1800215'                                             LIFE_ADJ= 'N/A     '                                                            RADESYS = 'ICRS    '           / World coordinate reference frame               TARG_RA =       67.84999948647 / [deg] Target right ascension                   TARG_DEC=   18.006110341666666 / [deg] Target declination                                                                                                                          / PROVENANCE INFORMATION                                     PROPOSID=                 8482 / Program identifier                             PINAME  = 'Linsky  '           / Principal Investigator                         MTFLAG  = '' / Moving Target Flag                                               EXTENDED= '?       '           / Is target extended?                            CAL_VER = 'HSLA Cal 1.2.5'     / HLSP processing software version               HLSPID  = 'HSLA    '           / Name ID of this HLSP collection                HSLPNAME= 'Hubble Spectroscopic Legacy Archive' / Name ID of this HLSP collectioHLSPLEAD= 'John Debes'         / Full name of HLSP project lead                 HLSP_LVL=                    5 / HASP HLSP Level                                LICENSE = 'CC BY 4.0'          / License for use of these data                  LICENURL= 'https://creativecommons.org/licenses/by/4.0/' / Data license URL     REFERENC= 'https://ui.adsabs.harvard.edu/abs/2020RNAAS...4..205R' / Bibliographi                                                                                                   / ARCHIVE SEARCH KEYWORDS                                    MINWAVE =               1140.0 / Minimum wavelength in spectrum                 MAXWAVE =               1730.0 / Maximum wavelength in spectrum                 CENTRWV =               1435.0 / Central wavelength of the data                 BANDWID =                590.0                                                  HSLANAME= '2massj04312405p1800215--4396'                                        RA_TARG =       67.85024071491                                                  DEC_TARG=       18.00596026716                                                  UATMATCH= 'T Tauri stars'                                                       UATNUM  =                 1681                                                  TIER1   = 'Star    '                                                            TIER2   = 'Young stellar object'                                                TIER3   = 'T Tauri star'                                                        SOURCE  = 'SIMBAD  '                                                            HSLAEPCH=                 2016                                                  END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             XTENSION= 'BINTABLE'           / binary table extension                         BITPIX  =                    8 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                 4520 / length of dimension 1                          NAXIS2  =                    1 / length of dimension 2                          PCOUNT  =                    0 / number of group parameters                     GCOUNT  =                    1 / number of groups                               TFIELDS =                    5 / number of table fields                         TTYPE1  = 'WAVELENGTH'                                                          TFORM1  = '226E    '                                                            TUNIT1  = 'Angstrom'                                                            TTYPE2  = 'FLUX    '                                                            TFORM2  = '226E    '                                                            TUNIT2  = 'erg /s /cm**2 /Angstrom'                                             TTYPE3  = 'ERROR   '                                                            TFORM3  = '226E    '                                                            TUNIT3  = 'erg /s /cm**2 /Angstrom'                                             TTYPE4  = 'SNR     '                                                            TFORM4  = '226E    '                                                            TTYPE5  = 'EFF_EXPTIME'                                                         TFORM5  = '226E    '                                                            TUNIT5  = 's       '                                                            EXTNAME = 'SCI     '           / Spectrum science arrays                        TIMESYS = 'UTC     '           / Time system in use                             TIMEUNIT= 's       '           / Time unit for durations                        TREFPOS = 'GEOCENTER'          / Time reference position                                                                                                                              / FITS TIME COORDINATE KEYWORDS                           DATE-BEG= '2000-01-26T01:19:47' / Date-time of first observation start          DATE-END= '2000-01-26T05:00:44' / Date-time of last observation end             MJD-BEG =       51569.05541384 / MJD of first exposure start                    MJD-END =       51569.20885106 / MJD of last exposure end                       XPOSURE =   7499.5782500000005 / [s] Sum of exposure durations                  S_REGION= 'CIRCLE 67.84999948647 18.006110341666666 0.00034722222222222224' / ReSPORDER =                    1                                                  END                                                                             DéNHDé`˙Dés´DéÜ]DéôDé´¿DéærDé—#Dé„’DéˆáDè	8DèÍDè.õDèAMDèSˇDèf∞DèybDèåDèû≈Dè±wDèƒ(Dè÷⁄DèÈåDè¸=DêÔDê!†Dê4RDêGDêYµDêlgDêDêë Dê§|Dê∑-Dê…ﬂDê‹êDêÔBDëÙDë•Dë'WDë:DëL∫Dë_lDërDëÑœDëóÄDë™2Dëº‰DëœïDë‚GDëÙ˘Dí™Dí\Dí-Dí?øDíRqDíe"Díw‘DíäÖDíù7DíØÈDí¬öDí’LDíÁ˝Dí˙ØDìaDì Dì2ƒDìEuDìX'DìjŸDì}äDìê<Dì¢ÌDìµüDì»QDì€DìÌ¥Dî eDîDî%…Dî8zDîK,Dî]ﬁDîpèDîÉADîïÚDî®§DîªVDîŒDî‡πDîÛjDïDïŒDï+Dï>1DïP‚DïcîDïvFDïà˜Dïõ©DïÆZDï¡Dï”æDïÊoDï˘!Dñ“DñÑDñ16DñCÁDñVôDñiJDñ{¸DñéÆDñ°_Dñ¥Dñ∆√DñŸtDñÏ&Dñ˛◊DóâDó$;Dó6ÏDóIûDó\ODóoDóÅ≥DóîdDóßDóπ«DóÃyDóﬂ+DóÒ‹DòéDò?Dò)ÒDò<£DòOTDòbDòt∑DòáiDòöDò¨ÃDòø~Dò“/Dò‰·Dò˜ìDô
+DDôˆDô/®DôBYDôUDôgºDôznDôç Dôü—Dô≤ÉDô≈4Dô◊ÊDôÍòDô˝IDö˚Dö"¨Dö5^DöHDöZ¡DömsDöÄ$Döí÷Dö•àDö∏9Dö ÎDö›úDöNDõ Dõ±Dõ(cDõ;DõM∆Dõ`xDõs)DõÖ€DõòçDõ´>DõΩDõ–°Dõ„SDõˆDú∂DúhDú.Dú@ÀDúS}Dúf.Dúx‡DúãëDúûCDú∞ıDú√¶Dú÷XDúÈ	Dú˚ªDùmDù!Dù3–DùFÅDùY3DùkÂDù~ñDùëHDù£˘Dù∂´Dù…]Dù‹DùÓ¿DûqDû#Dû&’Dû9ÜDûL8Dû^ÍDûqõDûÑMDûñ˛Dû©∞Dûºb'œœ–ß4∆¶ÃÈô¶wΩ¶<„&5C∂•=«c•∫ÉÔ•˛—V•“˜´•V%•?ín$Ã•dL8•J!]§ËéÑ£¨iŒ#J˙¢•Õ˝"¥õx£˘⁄§é‚T§#	Ë$ﬁ£§¨Ÿ§©Œ1$ÜX$mÎI§ëå#Ó“8£.∆í£€ûá#‚‡t£ÉÒD§C¬§Ì∑°Ã∏Ÿ§Eø£hc7¢£N!ò®º$pœ§üñ"<é´§<Êõ#ûGu!¬€£b˛˚§1L√£È®%£]∫M¢∫´-§(R£O‹æ#	˛¯#~¥»§“£Œ{π£-£3–¿#Oáa#é#5:#∑4$ê¡Å$í#&Á#ŒΩñ§4#ßTy#Âà°¬*¯°PlÃ#í~®#„…£1ñ≥°˙o£$E–$˙£-i®"º^£1rs£}ãà$£G„$!Ö´#,	–$Üº#ñ3€#¬àF#Í>ı#RÃË$È≈#÷a,#√ˇ°$1bí$A™Ç#(r$Ö˚#πœá$@ù4#çœÇ$€∂⁄$!Q$än $ ›Ë$ã˘ß$âAŒ$ÄF”$\Íj%4à$Q=å%‘≥$èK.#b<	#ßπn£Ù)§£.¸§í•Uª¶iFf¶ªΩ%}éª§Ìßz&7#2b•¬÷/•÷ïú%ì™%¶(9•4íÌ•ΩÌ€§û¥C$º£N$Í••c@•§hB%ı≤$TFÏ§‚‘%…ÛD&Q˚6&ñs•E˝#˛≠ó£®áË£Õ$§Ê#«¨|$Sœ$#YC$h£$QB$o„z#ù#·Ü—#ÈH$k≈À$)_Ω!ÖÔ¸#û˝<¢Öã$^¥" Ñk#∏“f!Ü«ö$Jﬁ∂!•ˇ·$HÖŸ"æ¡π#∆§$6a3$TAT$ ≤#gJŸ£6øs£R#ào"ÓP£çÏ#Ü∆¡#’yb#ê>"£6ò"®€#üœ#|<E"Íc*°Ωõ#ä«6¢	øz£%qS"⁄µ £%B#ú#pîÙ#ÿJ#è„È¢É0|≥ü"∞	û¢èƒz#íS≈!o˘2"{û	#c¯˛#ïºÿ#+ô%¢∂<‡#™""ã#ZÅ!’É©¢˚Úâ!|%‘!ê+$ ·Ÿ#∫ú˜#bY]"¬´ú¢—Rè¢Ω0c¢•h¢ÄB7"}ì!£ÛÖ(xÕ&¡ﬁÊ&L ∆&kV& fÔ&Dì%€«˜%àíµ%í^$Â˙%aü$Ò=F%å9$y#~$ZÀ$ëø@$≤˝ì$≠*$˛Ê$õ≈Ñ$Äæ∏$/W8$I*•$≈‘$I»¯#Øﬂ$wÕë$fé√#óH$Ca$îã#ı…ˆ$'œ#ÍdÅ#¥\n#Æ¥#˛JÔ#Gª#ÂN#„îˆ#Î∫$({	#å>K#‚´T#;)y#ÛÅ`#∆	#©ÖÍ#/‚#ÅûÊ#ú˙#øb∆#%d˝#•# •##Ÿ£v#›Õ#dºV#ìì°#äÈ#¿ΩÊ#¥º#Ø‹`#±aÕ$A#·Ôr#≠oà#¬wE# \è#ºã#£ÖV#å⁄U#Çü*#´1a#¡¬#kÍó#ÅÇÍ#T%∆#…b¯#_£ˆ#ç€≥#C£#\Àˇ#Ù +#íZ#ÔL1#≥Ê´#ﬂéÿ#¡Á#ÀFO#“ÈQ#±0'#·a#…=ª#√U#‰Pt#È7~#ßq[$ æ·#∫É#„`f#≠/∫$≠¥#”£≈#¸¬#ƒ8#˚ïØ#¯í\#ÒHw#„†@$!#›ÿ$‰Q$'±{$v≈$-Ê_$!“ı$#”∏$^å$|¶J$ñ-k$ùr%Kîa%U˚A%lËÄ%`H%_ü5%\°U%e5`%c¨ú%Y0%Y?ˆ%Yôs%\…ö%T÷∂%Ns%R‘Z%Y$Û%M¶î%N]í%R}f%C;∂%)∆¢$∑^¯$r—*$Bû$wG$}#ˇpB$$ #Ô†∏#°’S#¡ëÔ#f æ#ìÕ"#b¥#ΩVﬁ#¶≈+#8JS#ÇN[###ú∫s#9∆Ω#â`â#/ﬂ#´!r#.Å2#®’…#AÈ/#QGI#†Ò¯#©÷≠#ç5R#g—"”%#"·ÙC#f*e#@àı"ΩA#cß#Å—≤#AÆè#>ão#3õ¡#kE#\Y#:µ«#7\#hl2#S"Àª⁄#5æl"¡îd#dfx#T<∆#{Rj#]¶R"˜áµ#f/#,5)#µû#\º.#‘∑##„Ê#Mâj#\Ì#?ô"ıu3#:Ï^#$Wº#7}f#/9"∑ Ö#É#1â#ã˚4#gUÍ#GˇÖ#/Ã"≈™•"ÊfR"˚Ì# v·#….#$~?BÈIø¬aÜ¿ Dø∆È®øªÄ?lü£æ›≥øÆŒ©¿i∞Ë¿j÷Úø∏∫˝øÀK->lhØ¿jïÀ¿lÄÈøÃ=9ævóŒ>a¿nõT=îhoæ¯hŒø–úÂøOz∂? jæ–Îj¿w+•?ä…´?Ñ>¿vKÕ?uËæ†FÉødæ??-9øø›ÃXøﬁ††ΩN∂¿|õÍø∏{æ7râ="6 ?∂YçøC‚=‘Ù◊¿Å0m?&fì=z‚<ø+e=¿Å®ÃøÊº=ø4Ãcæy∞≥¿ÇC∏ø!2j>ÆTL?Ã˜¿Éz˘øÁ`æÛœø&µ“?	—Ò>ΩJg?Á‡>⁄ı:@¸ñ?Ø#î>ˆ[^?àP¿Ñ‘„?c2Ö>ﬁ%lΩ∞s2ΩL=‹?[?ñz¢ø@¥ÛΩ˜ÉRøF:•?æ•¸øFÅ,>©∞7øhÏŸøí¸?ñ%ºøÍ;?¨À∆>Ùœ≥?òÁ9?FN%?t˝x?é)W?H?≥]—?à[T?Äoæ?∆Â ?‘ï‰>Àï(@4t?ûX?ÿ‹Ü?Qû˘@83E?√ ˇ@s?®M=@nà@[‹@–?¯t	@X|[?ÚNO@Y;·?⁄¿l>¿uM>ˆËÆæf‰Àø˛˛ïø®ô¿Xê≠¡F”¡F¯Ì?ülhø)@¡£=Kpkøﬂø¯¸)?§Ï™?∫‘MøTÓGøﬂŒaæ∫∂>⁄π?ƒäøçTø«°π?-A≤>Ñ‘ø±??ıù4@â´Q@‚3iøÿ∆?@§æﬁ?Úø(Ê øë;A?HŸ?∆Ø˛?†Õ?˜Ïµ?‰J≈@†È?0u‘?√OÚ?)√—@c˙@ˇú=∫›?ú,Óæuæ'?ıù>>]1g?¨4œ=ƒ/¡@Ωm=ÛÖ€@>˚’ˇ?@ˇ‡@@˜≤?ÈP«?Äcø›ë¯ø∞Ãa?óM9?CQø“j??óè?“{ò?/7g>€G†>¨Ç?≠2/?í≠? Øvæ'€ë?ò€'æ}jøœ‚∑?Ôø⁄ãÕ?Æ˘>?ë0?‹!?¶0îøã;8‹ÒO?ÿ√ø∑Ï?©¥d=Õ&>ƒÑ?ç¯ﬁ?≠Çí?eG*ø>í?U0h>I'¯?JÀ>5˘üø∞9:=Õzb=¸t!@¨?ŒÇd?ê›a?Ωﬁøáå@øR5÷æóë‘æˇó>p´>óEÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†EÍ\†E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+E§
+                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                        XTENSION= 'BINTABLE'           / binary table extension                         BITPIX  =                    8 / array data type                                NAXIS   =                    2 / number of array dimensions                     NAXIS1  =                  440 / length of dimension 1                          NAXIS2  =                    3 / length of dimension 2                          PCOUNT  =                    0 / number of group parameters                     GCOUNT  =                    1 / number of groups                               TFIELDS =                   18 / number of table fields                         TTYPE1  = 'FILENAME'                                                            TFORM1  = '64A     '                                                            TTYPE2  = 'EXPNAME '                                                            TFORM2  = '32A     '                                                            TTYPE3  = 'PROPOSID'                                                            TFORM3  = '32A     '                                                            TTYPE4  = 'TELESCOPE'                                                           TFORM4  = '32A     '                                                            TTYPE5  = 'INSTRUMENT'                                                          TFORM5  = '32A     '                                                            TTYPE6  = 'DETECTOR'                                                            TFORM6  = '32A     '                                                            TTYPE7  = 'DISPERSER'                                                           TFORM7  = '32A     '                                                            TTYPE8  = 'CENWAVE '                                                            TFORM8  = '32A     '                                                            TTYPE9  = 'APERTURE'                                                            TFORM9  = '32A     '                                                            TTYPE10 = 'LIFE_ADJ'                                                            TFORM10 = '32A     '                                                            TTYPE11 = 'SPECRES '                                                            TFORM11 = 'D       '                                                            TTYPE12 = 'CAL_VER '                                                            TFORM12 = '32A     '                                                            TTYPE13 = 'MJD_BEG '                                                            TFORM13 = 'D       '                                                            TUNIT13 = 'd       '                                                            TTYPE14 = 'MJD_MID '                                                            TFORM14 = 'D       '                                                            TUNIT14 = 'd       '                                                            TTYPE15 = 'MJD_END '                                                            TFORM15 = 'D       '                                                            TUNIT15 = 'd       '                                                            TTYPE16 = 'XPOSURE '                                                            TFORM16 = 'D       '                                                            TUNIT16 = 's       '                                                            TTYPE17 = 'MINWAVE '                                                            TFORM17 = 'D       '                                                            TUNIT17 = 'Angstrom'                                                            TTYPE18 = 'MAXWAVE '                                                            TFORM18 = 'D       '                                                            TUNIT18 = 'Angstrom'                                                            EXTNAME = 'PROVENANCE'         / Metadata for contributing observations         SPORDER =                    1                                                  END                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             o5kr01010_x1d.fits                                              o5kr01ebq                       8482                            HST                             STIS                            FUV-MAMA                        G140L                           1425                            52X0.5                          ?                               @íò     3.6.1 (02-Nov-2026)             @È.!≈Û>—@È."0ùÁ≤@È."õHêì@°îe° ¿É@ë–     @õ     o5kr01020_x1d.fits                                              o5kr01edq                       8482                            HST                             STIS                            FUV-MAMA                        G140L                           1425                            52X0.5                          ?                               @íò     3.6.1 (02-Nov-2026)             @È.#¶ê”L@È.$/ˇÚî@È.$πo‹@¶¶]¬è\)@ë–     @õ     o5kr01030_x1d.fits                                              o5kr01ehq                       8482                            HST                             STIS                            FUV-MAMA                        G140L                           1425                            52X0.5                          ?                               @íò     3.6.1 (02-Nov-2026)             @È.%–’ä@È.&?Ä L@È.&ÆËk@¢\d¨1'@ë–     @õ                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                                             
