@@ -591,7 +591,7 @@ if __name__ == "__main__":
                 check_df.hist(figsize=(12, 8), bins=50)
                 plt.suptitle(f'{object_name} -- {line_name}', fontsize=16)
                 plt.tight_layout()
-                plt.savefig(f"{object_name}_histogram_{line_name}.png")
+                plt.savefig(f"RESULT_{object_name}_histogram_{line_name}.png")
                 plt.show()
 
                 # making a wavelength array from the emcee wavelength array
@@ -618,7 +618,7 @@ if __name__ == "__main__":
                 plt.xlabel(r"Wavelength [$\AA$]")
                 plt.ylabel(r"$F_\lambda \ [erg \ cm^{-2} s^{-1} \AA^{-1}$]")
                 plt.legend()
-                plt.savefig(f"{object_name}_fit_{line_name}.png")
+                plt.savefig(f"RESULT_{object_name}_fit_{line_name}.png")
                 plt.show()
 
 
@@ -666,7 +666,7 @@ if __name__ == "__main__":
         plt.legend()
         plt.tight_layout()
 
-        plt.savefig('BPT_Diagram.png')
+        plt.savefig('RESULT_BPT_Diagram.png')
         plt.show()
 
 
