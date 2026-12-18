@@ -1,4 +1,5 @@
 ###  HW6 – Space Garbage
+###  Gabi Oliva
 
 # A heavy steel rod and a spherical ball-bearing, discarded by a passing spaceship, are
 # floating in zero gravity and the ball bearing is orbiting around the rod under the effect
